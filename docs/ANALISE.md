@@ -41,7 +41,7 @@ formato v6 (aulas de 15 min, visual real, prática que termina em algo conferív
 Estrutura do repo (já criada):
 
 ```
-dev-ia-validacao/
+arckhe-dev-ia-validacao/
   docs/            fontes + esta análise + plano de vídeos
   context/         curriculo.md (+ plano-mN.md / leitor-mN.md por módulo, como no OSWork)
   aulas/           aula-N.html (uma section por arquivo)

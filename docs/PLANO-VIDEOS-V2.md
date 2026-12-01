@@ -12,7 +12,7 @@ Motor: `~/projetos/explicavideos` (README 2.2.3, `engine/v2/AUTHORING.md`). Refe
 ## Cadeia de dependências (nada pula etapa)
 
 1. **Aulas do módulo prontas** (auditor ≥ 9/10) — o vídeo narra o curso; sem aula nêo há roteiro.
-2. **Roteiro de cenas** `~/projetos/output/dev-ia-validacao/roteiro/mN-pt.json` (title, chapter, speech, labels,
+2. **Roteiro de cenas** `~/projetos/output/arckhe-dev-ia-validacao/roteiro/mN-pt.json` (title, chapter, speech, labels,
    source, kind, takeaway), revisado pelo Nei antes do `start`.
 3. **v1 = avatar do Nei no HeyGen Studio** pela assinatura (template TEMPLATE-AVATAR16, voz ARCKHÉTIME, Avatar III),
    blocos de até 4.400 caracteres. **Consome crédito HeyGen → só com ok explícito no momento, nunca em background.**
@@ -28,8 +28,8 @@ Configs a criar em `~/projetos/explicavideos/examples/` (copiando os do OSWork v
 
 ```json
 {"id":"devia62-m1","title":"Dev com IA v6.2 · Módulo 1","source_repo":"/home/nmaldaner/projetos/dev-ia-validacao",
- "output":"/home/nmaldaner/projetos/output/dev-ia-validacao/m1","languages":["pt"],
- "scene_files":{"pt":"/home/nmaldaner/projetos/output/dev-ia-validacao/roteiro/m1-pt.json"},
+ "output":"/home/nmaldaner/projetos/output/arckhe-dev-ia-validacao/m1","languages":["pt"],
+ "scene_files":{"pt":"/home/nmaldaner/projetos/output/arckhe-dev-ia-validacao/roteiro/m1-pt.json"},
  "github_repo":"linnoff88-dev/dev-ia-validacao","release_tag":"video-v1.0.0","template":"TEMPLATE-AVATAR16",
  "profile":"/home/nmaldaner/.cache/ARCKHÉccbot/perfil-heygen","max_chars":4400,
  "transcriber":"whisper-local","balanced_blocks":true}

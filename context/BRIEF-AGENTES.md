@@ -13,7 +13,7 @@ Skill: `~/.claude/skills/formato-curso-v6` — leia `references/CONTEUDO-INICIAN
   Personagens: **Rafael** (desenvolvedor autônomo, ~40, barba curta, camiseta verde) e **Carla** (analista de operações, ~50,
   cabelo grisalho curto, blusa verde clara). Estilo editorial fixo do script.
 - `context/plano-mN.md` — tabela das 5 aulas + metáfora/cena de cada.
-- `~/projetos/output/dev-ia-validacao/roteiro/mN-pt.json` — roteiro de vídeo do módulo, no formato de `roteiro/m1-pt.json`
+- `~/projetos/output/arckhe-dev-ia-validacao/roteiro/mN-pt.json` — roteiro de vídeo do módulo, no formato de `roteiro/m1-pt.json`
   (abertura "Olá, eu sou Nei Maldaner, e este é o módulo N do curso Dev com IA…", 3–4 cenas por aula, fechamento; ~14.000
   caracteres no total; `kind` ∈ flow|compare|steps|terminal; números e siglas por extenso na fala; "Pause o vídeo e faça a
   prática da aula N" no fim de cada aula). A fala segue o texto da aula, sem fato novo.
@@ -24,7 +24,7 @@ NêO edite `curso.json`, `curso.html`, `landing.html`, aulas de outro módulo, n
 
 ```bash
 D=/tmp/claude-1000/-home-nmaldaner-projetos-wifi/c91fb82a-1307-42a7-b54f-9dd798803f45/scratchpad/mN   # seu N
-rm -rf $D && mkdir -p $D && cp -r ~/projetos/dev-ia-validacao/{aulas,assets,curso.json,landing.html} $D/
+rm -rf $D && mkdir -p $D && cp -r ~/projetos/arckhe-dev-ia-validacao/{aulas,assets,curso.json,landing.html} $D/
 # no curso.json da CÓPIA: modulos = [{"titulo":"Módulo N · …","aulas":[suas 5 aulas]}] e apague os aula-*.html que nêo sêo seus
 S=~/.claude/skills/formato-curso-v6/scripts; python3 $S/montar-curso.py $D && node $S/auditar-curso.cjs $D/curso.html && node $S/testar-motor.cjs $D/curso.html
 ```
