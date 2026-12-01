@@ -1,41 +1,30 @@
-# Dev com IA v6.2 ê¢â¬â Um faz, o outro confere
+[![arckhe-dev-ia-validacao — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# Dev com IA v6.2 — Um faz, o outro confere
 
+Curso ARCKHÉ AI (formato v6, perfil técnico, em módulos) sobre desenvolver com Claude e Codex com **validação
+cruzada** e **orçamento consciente**: briefing com critério de aceite → plano criticado → implementação com *diff*
+revisado → testes e aceite humano → handoff. Modelo e esforço escolhidos por etapa.
 
-Curso ARCKHê AI (formato v6, perfil têÂ©cnico, em mêÂ³dulos) sobre desenvolver com Claude e Codex com **validaêÂ§êÂ£o
-cruzada** e **orêÂ§amento consciente**: briefing com critêÂ©rio de aceite ê¢â â plano criticado ê¢â â implementaêÂ§êÂ£o com *diff*
-revisado ê¢â â testes e aceite humano ê¢â â handoff. Modelo e esforêÂ§o escolhidos por etapa.
+**Estado (1.2.0, 28/09/2026):** curso completo, 6 módulos e 30 aulas, em PT, [EN](https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/en/) e [ES](https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/es/).
 
-**Estado (1.2.0, 28/09/2026):** curso completo, 6 mêÂ³dulos e 30 aulas, em PT, [EN](https://linnoff88-dev.github.io/ e [ES](https://linnoff88-dev.github.io/
-
-**Curso:** https://linnoff88-dev.github.io/
+**Curso:** https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/
 
 - Fontes: [`docs/sintese-executiva-2026-09-27.md`](docs/sintese-executiva-2026-09-27.md), [`docs/mensagem-nei-2026-09-27.md`](docs/mensagem-nei-2026-09-27.md)
 - Como montar: [`docs/ANALISE.md`](docs/ANALISE.md)
-- CurrêÂ­culo (6 mêÂ³dulos êâ 5 aulas): [`context/curriculo.md`](context/curriculo.md)
-- VêÂ­deo-aulas (explicavideos v2): [`docs/PLANO-VIDEOS-V2.md`](docs/PLANO-VIDEOS-V2.md)
+- Currículo (6 módulos × 5 aulas): [`context/curriculo.md`](context/curriculo.md)
+- Vídeo-aulas (explicavideos v2): [`docs/PLANO-VIDEOS-V2.md`](docs/PLANO-VIDEOS-V2.md)
 
-## Mais no ARCKHê AI
+## Mais no ARCKHÉ AI
 
-- [Ficha deste curso no ARCKHê AI](https://www.ARCKHê AI/cursos/303-dev-com-ia-v6-2-um-faz-o-outro-confere/)
-- [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHê AI/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.ARCKHê AI/cursos/)
+- [Ficha deste curso no ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/cursos/303-dev-com-ia-v6-2-um-faz-o-outro-confere/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/cursos/)
 
-<!-- ARCKHê-backlink:v1 -->
-## Mais no ARCKHê AI
+<!-- arckhe-backlink:v1 -->
+## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://www.ARCKHê AI/cursos/303-dev-com-ia-v6-2-um-faz-o-outro-confere/)
-- [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHê AI/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.ARCKHê AI/cursos/)
-<!-- /ARCKHê-backlink:v1 -->
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/cursos/303-dev-com-ia-v6-2-um-faz-o-outro-confere/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/cursos/)
+<!-- /arckhe-backlink:v1 -->
