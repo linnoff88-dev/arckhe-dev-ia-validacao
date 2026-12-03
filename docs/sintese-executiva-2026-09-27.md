@@ -34,5 +34,5 @@ A ideia de que a IA hoje é subsidiada e poderá custar mais por uso no futuro �
 
 ## Fontes
 
-- [Área Codex + Claude — Eventos ARCKHÉ](https://eventos.ARCKHÉ AI/codex-claude/): seis níveis de uso conjunto, tabela de tarefas, revisêo cruzada, imagens, limites e integraçêo dos projetos.
-- [Área Claude → Codex — Eventos ARCKHÉ](https://eventos.ARCKHÉ AI/claude-codex/): contexto portátil, auditoria, prova de leitura e *handoff*.
+- [Área Codex + Claude — Eventos ARCKHÉ](https://linnoff88-dev.github.io/arckhe-ai/): seis níveis de uso conjunto, tabela de tarefas, revisêo cruzada, imagens, limites e integraçêo dos projetos.
+- [Área Claude → Codex — Eventos ARCKHÉ](https://linnoff88-dev.github.io/arckhe-ai/): contexto portátil, auditoria, prova de leitura e *handoff*.
