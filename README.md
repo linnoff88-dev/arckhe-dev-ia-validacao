@@ -17,14 +17,14 @@ revisado → testes e aceite humano → handoff. Modelo e esforço escolhidos po
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha deste curso no ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/cursos/303-dev-com-ia-v6-2-um-faz-o-outro-confere/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/cursos/)
+- [Ficha deste curso no ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/)
 
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/cursos/303-dev-com-ia-v6-2-um-faz-o-outro-confere/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/)
 <!-- /arckhe-backlink:v1 -->

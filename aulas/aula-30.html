@@ -1,179 +1,71 @@
 <style>
 /* === ARCKHÉ Responsive === */
 @media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
+body { font-size: 15px; }
+.wrap, .container, .maxw { padding: 0 1rem; }
+h1 { font-size: 1.8rem; }
+h2 { font-size: 1.4rem; }
+h3 { font-size: 1.2rem; }
+.grid, .cols { grid-template-columns: 1fr; }
+.nav, .menu { flex-wrap: wrap; }
+.btn, .cta { width: 100%; text-align: center; }
+.hero, .banner { padding: 2rem 1rem; }
+table { display: block; overflow-x: auto; }
+pre { font-size: 0.8rem; overflow-x: auto; }
+img, video { max-width: 100%; height: auto; }
 }
 @media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
+body { font-size: 14px; }
+h1 { font-size: 1.5rem; }
+h2 { font-size: 1.2rem; }
+.grid, .cols { grid-template-columns: 1fr; }
+.btn, .cta { padding: 0.7rem 1rem; }
 }
 @media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+.wrap, .container { max-width: 1100px; margin: 0 auto; }
 }
 /* Viewport meta (se não existir) */
-</style>
-<section class="view" id="v-aula-30" data-aula="30" data-tempo="15min">
-<div class="aula">
-<header class="a-hero">
-  <p class="kicker">Módulo 6 · Aula 5 de 5</p>
-  <h1>Ampliar, ajustar ou parar: <em>a decisêo do piloto</em></h1>
-  <figure class="cena"><img src="assets/img/aula-30.webp" width="1280" height="720" alt="Um desenvolvedor e uma analista de operações conversam numa pequena mesa de reuniêo diante do relatório de uma página do piloto, decidindo o próximo passo."></figure>
-  <p class="promise">Você consegue entregar o relatório de uma página do seu piloto e escrever a decisêo: ampliar, ajustar ou parar, com o motivo.</p>
-  <p class="why">Um piloto sem decisêo no fim vira só uma experiência. O relatório junta o que você mediu no curso inteiro e responde a uma pergunta: vale fazer assim de novo, em mais tarefas?</p>
-  <div class="em1min">
-    <p class="k">Em 1 minuto</p>
-    <ol>
-      <li>Relatório de uma página: tarefa, critérios, problemas achados, custo e decisêo.</li>
-      <li>Três saídas possíveis: ampliar, ajustar ou parar. Todas sêo resultado.</li>
-      <li>A decisêo é sua, com data e com a próxima revisêo marcada.</li>
-    </ol>
-  </div>
-</header>
-
-<section class="step" data-kind="ferramenta">
-  <h2><span class="n">1</span>O relatório cabe numa página</h2>
-  <p>Tudo o que você produziu no curso vira seis linhas. Elas trazem a tarefa do <span class="gterm" data-gl="briefing" data-def="Arquivo curto com objetivo, escopo, critérios de aceite e limites de uma tarefa. Os dois modelos leem o mesmo.">briefing</span>, os <span class="gterm" data-gl="criterio-de-aceite" data-def="Frase escrita antes do trabalho que diz como você vai conferir que ficou pronto. Ex.: 'a mensagem de teste chega na caixa da recepçêo'.">critérios de aceite</span> que passaram, os problemas achados e por quem. Depois, o custo e a comparaçêo da planilha da aula 28, e a decisêo.</p>
-  <p data-ex="desenvolvedor">Rafael montou o relatório do formulário da clínica em quinze minutos, copiando dos arquivos da pasta do piloto.</p>
-  <figure class="largo">
-    <div class="janela">
-      <div class="tela-top"><i></i><i></i><i></i><span>relatorio-piloto.md · Rafael</span></div>
-      <div class="janela-body">
-        <div class="item doc"><span class="pin">1</span> Tarefa: formulário de contato da clínica</div>
-        <div class="item doc"><span class="pin">2</span> Critérios: 3 de 3 passaram no teste</div>
-        <div class="item doc"><span class="pin">3</span> Problemas achados: 2 na crítica do plano, 1 no teste</div>
-        <div class="item doc"><span class="pin">4</span> Custo: tempo e uso da conta, da planilha piloto-custos</div>
-        <div class="item doc"><span class="pin">5</span> Comparaçêo: o mesmo tipo de tarefa feito do jeito antigo</div>
-        <div class="item doc"><span class="pin">6</span> Decisêo e data da próxima revisêo</div>
-      </div>
-    </div>
-    <ol class="passos">
-      <li><span class="pin">1</span><span>Do briefing.md.</span></li>
-      <li><span class="pin">2</span><span>Do aceite do módulo 4.</span></li>
-      <li><span class="pin">3</span><span>Da planilha, coluna de problemas.</span></li>
-      <li><span class="pin">4</span><span>Da planilha da aula 28.</span></li>
-      <li><span class="pin">5</span><span>Da coluna "Jeito antigo (min)" da planilha; estimativa vale, marcada "estimado".</span></li>
-      <li><span class="pin">6</span><span>O que esta aula ensina a escrever.</span></li>
-    </ol>
-  </figure>
-  <div class="calma"><p><span class="k">Se travou aqui, é normal</span>Pulou alguma etapa do piloto? Escreva "nêo feito" na linha. Um relatório honesto com lacunas vale mais que um completo inventado.</p></div>
-</section>
-
-<section class="step" data-kind="ferramenta">
-  <h2><span class="n">2</span>Três saídas, todas legítimas</h2>
-  <p>Ampliar é usar o método em mais tarefas do mesmo tipo. Ajustar é repetir o piloto mudando uma coisa. Parar é concluir que, para esse tipo de tarefa, o jeito antigo é melhor. Parar também é resultado.</p>
-  <p data-ex="analista">Carla ampliou para o relatório mensal. Rafael ajustou: a <span class="gterm" data-gl="revisao-cruzada" data-def="Um modelo faz o trabalho e outro modelo, ou outra conversa, examina o resultado real apontando falhas com evidência.">revisêo cruzada</span> do plano achou muito, mas a da troca de textos nêo achou nada, e ele vai tirá-la.</p>
-  <figure class="largo">
-    <div class="janela">
-      <div class="tela-top"><i></i><i></i><i></i><span>Quando escolher cada saída</span></div>
-      <div class="janela-body">
-        <div class="item doc"><span class="pin">1</span> Ampliar: critérios passaram e o custo cabe na conta</div>
-        <div class="item doc"><span class="pin">2</span> Ajustar: passou, mas uma etapa custou sem achar nada</div>
-        <div class="item doc"><span class="pin">3</span> Parar: nêo passou, ou custou mais que o jeito antigo</div>
-      </div>
-    </div>
-    <ol class="passos">
-      <li><span class="pin">1</span><span>Mais tarefas do mesmo tipo.</span></li>
-      <li><span class="pin">2</span><span>Mude uma coisa e repita.</span></li>
-      <li><span class="pin">3</span><span>Registre o porquê e siga sem culpa.</span></li>
-    </ol>
-  </figure>
-</section>
-
-<section class="step" data-kind="fundamento">
-  <h2><span class="n">3</span>A decisêo é sua, com data</h2>
-  <p>O <span class="gterm" data-gl="modelo" data-def="O programa de IA que lê o seu pedido e escreve a resposta, como o Claude ou o GPT. Outro modelo = outra IA; uma conversa nova do mesmo assistente também serve como segundo olhar.">modelo</span> pode resumir o relatório e apontar números que nêo batem. A decisêo de ampliar é de quem responde pelo trabalho. Escreva a decisêo, o motivo e quando vai rever.</p>
-  <p data-ex="analista">Carla escreveu: "Ampliar para o relatório mensal. Motivo: 3 de 3 critérios e 25 minutos contra duas horas. Revisar em 30 dias."</p>
-  <figure class="largo">
-    <div class="lado">
-      <div class="antes"><span class="rot">Sem decisêo</span><p>"O piloto foi interessante, vamos ver."</p><p><b>Depois de um mês:</b> ninguém lembra o que foi medido.</p></div>
-      <div class="depois"><span class="rot">Decisêo escrita</span><p>"Ampliar. Motivo: 3 de 3 critérios, 25 minutos contra 120. Revisar em 30 dias."</p><p><b>Depois de um mês:</b> ela compara com o novo mês.</p></div>
-    </div>
-  </figure>
-</section>
-
-<section class="step" data-kind="fundamento">
-  <h2><span class="n">4</span>Para onde ir depois</h2>
-  <p>O ciclo do curso é o começo. Três caminhos do ARCKHÉ, todos abertos, continuam daqui.</p>
-  <p>O guia do <a href="https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/" Both</a> traz os seis níveis de uso conjunto e prompts prontos. O <a href="https://github.com/linnoff88-dev/claudex">claudex</a> automatiza o debate de um plano grande entre Claude e Codex. E o curso <a href="https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/" → Codex</a> ensina a guardar o contexto do projeto em arquivos que qualquer assistente lê.</p>
-  <p>O claudex roda no <span class="gterm" data-gl="terminal" data-def="Janela de texto em que você digita comandos para o computador executar e lê a resposta.">terminal</span>, com o Claude Code e o Codex prontos para uso. Os outros dois servem para quem usa o app.</p>
-  <p data-ex="desenvolvedor">Rafael foi para o Use Both. Quer dar ao assistente uma meta com teste de sucesso e limite de parada, como na aula 19. Carla foi para o curso Claude → Codex: a equipe dela usa assistentes diferentes.</p>
-  <figure class="largo">
-    <div class="janela">
-      <div class="tela-top"><i></i><i></i><i></i><span>Próximos caminhos</span></div>
-      <div class="janela-body">
-        <div class="item doc"><span class="pin">1</span> Use Both: seis níveis e prompts prontos</div>
-        <div class="item doc"><span class="pin">2</span> claudex: debate automático de um plano grande (terminal)</div>
-        <div class="item doc"><span class="pin">3</span> Claude → Codex: contexto portátil em arquivos</div>
-      </div>
-    </div>
-    <ol class="passos">
-      <li><span class="pin">1</span><span>Para quem quer aprofundar o uso dos dois juntos.</span></li>
-      <li><span class="pin">2</span><span>Para quem planeja coisas grandes com frequência.</span></li>
-      <li><span class="pin">3</span><span>Para quem troca de assistente ou trabalha em equipe.</span></li>
-    </ol>
-  </figure>
-</section>
-
-<section class="practice" data-mode="tarefa">
-  <p class="pk">Pratique agora <span class="pcount">0/4</span></p>
-  <h3 class="ph">O relatório e a decisêo do seu piloto</h3>
-  <p class="pgoal">Pronto quando <code>relatorio-piloto.md</code> tiver as seis linhas e a decisêo com data de revisêo. Cerca de 12 minutos, no computador.</p>
-  <p class="psafe">É um arquivo seu; nada é enviado. Faltou uma etapa? Escreva "nêo feito". Se quiser, peça a um assistente que confira se os números do relatório batem com a planilha, e a decisêo continua sua.</p>
-  <div class="pcodewrap"><button class="pcopy" type="button">copiar</button><pre class="pcode"># Relatório do piloto
+/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style><section class="view" id="v-aula-30" data-aula="30" data-tempo="15min"><div class="aula"><header class="a-hero"> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script><p class="kicker">Módulo 6 · Aula 5 de 5</p><h1>Ampliar, ajustar ou parar: <em>a decisão do piloto</em></h1><figure class="cena"><img src="https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/aulas/" width="1280" height="720" alt="Um desenvolvedor e uma analista de operações conversam numa pequena mesa de reunião diante do relatório de uma página do piloto, decidindo o próximo passo."></figure><p class="promise">Você consegue entregar o relatório de uma página do seu piloto e escrever a decisão: ampliar, ajustar ou parar, com o motivo.</p><p class="why">Um piloto sem decisão no fim vira só uma experiência. O relatório junta o que você mediu no curso inteiro e responde a uma pergunta: vale fazer assim de novo, em mais tarefas?</p><div class="em1min"><p class="k">Em 1 minuto</p><ol><li>Relatório de uma página: tarefa, critérios, problemas achados, custo e decisão.</li><li>Três saídas possíveis: ampliar, ajustar ou parar. Todas são resultado.</li><li>A decisão é sua, com data e com a próxima revisão marcada.</li></ol></div></header><section class="step" data-kind="ferramenta"><h2><span class="n">1</span>O relatório cabe numa página</h2><p>Tudo o que você produziu no curso vira seis linhas. Elas trazem a tarefa do <span class="gterm" data-gl="briefing" data-def="Arquivo curto com objetivo, escopo, critérios de aceite e limites de uma tarefa. Os dois modelos leem o mesmo.">briefing</span>, os <span class="gterm" data-gl="criterio-de-aceite" data-def="Frase escrita antes do trabalho que diz como você vai conferir que ficou pronto. Ex.: 'a mensagem de teste chega na caixa da recepção'.">critérios de aceite</span> que passaram, os problemas achados e por quem. Depois, o custo e a comparação da planilha da aula 28, e a decisão.</p><p data-ex="desenvolvedor">Rafael montou o relatório do formulário da clínica em quinze minutos, copiando dos arquivos da pasta do piloto.</p><figure class="largo"><div class="janela"><div class="tela-top"><i></i><i></i><i></i><span>relatorio-piloto.md · Rafael</span></div><div class="janela-body"><div class="item doc"><span class="pin">1</span> Tarefa: formulário de contato da clínica</div><div class="item doc"><span class="pin">2</span> Critérios: 3 de 3 passaram no teste</div><div class="item doc"><span class="pin">3</span> Problemas achados: 2 na crítica do plano, 1 no teste</div><div class="item doc"><span class="pin">4</span> Custo: tempo e uso da conta, da planilha piloto-custos</div><div class="item doc"><span class="pin">5</span> Comparação: o mesmo tipo de tarefa feito do jeito antigo</div><div class="item doc"><span class="pin">6</span> Decisão e data da próxima revisão</div></div></div><ol class="passos"><li><span class="pin">1</span><span>Do briefing.md.</span></li><li><span class="pin">2</span><span>Do aceite do módulo 4.</span></li><li><span class="pin">3</span><span>Da planilha, coluna de problemas.</span></li><li><span class="pin">4</span><span>Da planilha da aula 28.</span></li><li><span class="pin">5</span><span>Da coluna "Jeito antigo (min)" da planilha; estimativa vale, marcada "estimado".</span></li><li><span class="pin">6</span><span>O que esta aula ensina a escrever.</span></li></ol></figure><div class="calma"><p><span class="k">Se travou aqui, é normal</span>Pulou alguma etapa do piloto? Escreva "não feito" na linha. Um relatório honesto com lacunas vale mais que um completo inventado.</p></div></section><section class="step" data-kind="ferramenta"><h2><span class="n">2</span>Três saídas, todas legítimas</h2><p>Ampliar é usar o método em mais tarefas do mesmo tipo. Ajustar é repetir o piloto mudando uma coisa. Parar é concluir que, para esse tipo de tarefa, o jeito antigo é melhor. Parar também é resultado.</p><p data-ex="analista">Carla ampliou para o relatório mensal. Rafael ajustou: a <span class="gterm" data-gl="revisao-cruzada" data-def="Um modelo faz o trabalho e outro modelo, ou outra conversa, examina o resultado real apontando falhas com evidência.">revisão cruzada</span> do plano achou muito, mas a da troca de textos não achou nada, e ele vai tirá-la.</p><figure class="largo"><div class="janela"><div class="tela-top"><i></i><i></i><i></i><span>Quando escolher cada saída</span></div><div class="janela-body"><div class="item doc"><span class="pin">1</span> Ampliar: critérios passaram e o custo cabe na conta</div><div class="item doc"><span class="pin">2</span> Ajustar: passou, mas uma etapa custou sem achar nada</div><div class="item doc"><span class="pin">3</span> Parar: não passou, ou custou mais que o jeito antigo</div></div></div><ol class="passos"><li><span class="pin">1</span><span>Mais tarefas do mesmo tipo.</span></li><li><span class="pin">2</span><span>Mude uma coisa e repita.</span></li><li><span class="pin">3</span><span>Registre o porquê e siga sem culpa.</span></li></ol></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">3</span>A decisão é sua, com data</h2><p>O <span class="gterm" data-gl="modelo" data-def="O programa de IA que lê o seu pedido e escreve a resposta, como o Claude ou o GPT. Outro modelo = outra IA; uma conversa nova do mesmo assistente também serve como segundo olhar.">modelo</span> pode resumir o relatório e apontar números que não batem. A decisão de ampliar é de quem responde pelo trabalho. Escreva a decisão, o motivo e quando vai rever.</p><p data-ex="analista">Carla escreveu: "Ampliar para o relatório mensal. Motivo: 3 de 3 critérios e 25 minutos contra duas horas. Revisar em 30 dias."</p><figure class="largo"><div class="lado"><div class="antes"><span class="rot">Sem decisão</span><p>"O piloto foi interessante, vamos ver."</p><p><b>Depois de um mês:</b> ninguém lembra o que foi medido.</p></div><div class="depois"><span class="rot">Decisão escrita</span><p>"Ampliar. Motivo: 3 de 3 critérios, 25 minutos contra 120. Revisar em 30 dias."</p><p><b>Depois de um mês:</b> ela compara com o novo mês.</p></div></div></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">4</span>Para onde ir depois</h2><p>O ciclo do curso é o começo. Três caminhos do ARCKHÉ, todos abertos, continuam daqui.</p><p>O guia do <a href="https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/" Both</a> traz os seis níveis de uso conjunto e prompts prontos. O <a href="https://github.com/linnoff88-dev/arckhe-claudex">claudex</a> automatiza o debate de um plano grande entre Claude e Codex. E o curso <a href="https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/" → Codex</a> ensina a guardar o contexto do projeto em arquivos que qualquer assistente lê.</p><p>O claudex roda no <span class="gterm" data-gl="terminal" data-def="Janela de texto em que você digita comandos para o computador executar e lê a resposta.">terminal</span>, com o Claude Code e o Codex prontos para uso. Os outros dois servem para quem usa o app.</p><p data-ex="desenvolvedor">Rafael foi para o Use Both. Quer dar ao assistente uma meta com teste de sucesso e limite de parada, como na aula 19. Carla foi para o curso Claude → Codex: a equipe dela usa assistentes diferentes.</p><figure class="largo"><div class="janela"><div class="tela-top"><i></i><i></i><i></i><span>Próximos caminhos</span></div><div class="janela-body"><div class="item doc"><span class="pin">1</span> Use Both: seis níveis e prompts prontos</div><div class="item doc"><span class="pin">2</span> claudex: debate automático de um plano grande (terminal)</div><div class="item doc"><span class="pin">3</span> Claude → Codex: contexto portátil em arquivos</div></div></div><ol class="passos"><li><span class="pin">1</span><span>Para quem quer aprofundar o uso dos dois juntos.</span></li><li><span class="pin">2</span><span>Para quem planeja coisas grandes com frequência.</span></li><li><span class="pin">3</span><span>Para quem troca de assistente ou trabalha em equipe.</span></li></ol></figure></section><section class="practice" data-mode="tarefa"><p class="pk">Pratique agora <span class="pcount">0/4</span></p><h3 class="ph">O relatório e a decisão do seu piloto</h3><p class="pgoal">Pronto quando <code>relatorio-piloto.md</code> tiver as seis linhas e a decisão com data de revisão. Cerca de 12 minutos, no computador.</p><p class="psafe">É um arquivo seu; nada é enviado. Faltou uma etapa? Escreva "não feito". Se quiser, peça a um assistente que confira se os números do relatório batem com a planilha, e a decisão continua sua.</p><div class="pcodewrap"><button class="pcopy" type="button">copiar</button><pre class="pcode"># Relatório do piloto
 Tarefa: &lt;do briefing.md&gt;
 Critérios: &lt;quantos de quantos passaram&gt;
-Problemas achados: &lt;quantos, e por quem: revisêo, teste, você&gt;
+Problemas achados: &lt;quantos, e por quem: revisão, teste, você&gt;
 Custo: &lt;tempo seu e uso da conta, da planilha&gt;
-Comparaçêo: &lt;coluna "Jeito antigo (min)" da planilha; se for estimativa, escreva "estimado"&gt;
-Decisêo: &lt;ampliar, ajustar ou parar&gt; · Motivo: &lt; &gt; · Revisar em: &lt;data&gt;</pre></div>
-  <ol class="psteps">
-    <li><label><input type="checkbox" data-ptask="1"> <span>Crie <code>relatorio-piloto.md</code> na pasta do piloto e cole o molde.</span></label></li>
-    <li><label><input type="checkbox" data-ptask="2"> <span>Preencha as cinco primeiras linhas copiando do briefing e da planilha.</span></label></li>
-    <li><label><input type="checkbox" data-ptask="3"> <span>Escolha ampliar, ajustar ou parar, pelo quadro "Quando escolher cada saída".</span></label></li>
-    <li><label><input type="checkbox" data-ptask="4"> <span>Escreva o motivo em uma frase e marque a data da revisêo na agenda.</span></label></li>
-  </ol>
-  <p class="pdone">Você fechou o piloto com uma decisêo que outra pessoa entende e confere.</p>
-</section>
-
-<div class="fecho">
-  <div class="cola">
-    <p class="k">Cola da aula</p>
-    <h3>Fechar o piloto</h3>
-    <ol>
-      <li><span><b>Uma página</b>tarefa, critérios, problemas, custo, comparaçêo e decisêo.</span></li>
-      <li><span><b>Três saídas</b>ampliar, ajustar ou parar, todas com motivo.</span></li>
-      <li><span><b>Revisêo marcada</b>a decisêo tem data para ser revista.</span></li>
-    </ol>
-  </div>
-  <div class="next-action">
-    <p class="nak">Seu próximo passo</p>
-    <p class="na-win">Você terminou o curso com um método testado na sua própria tarefa: um faz, o outro confere, e você decide.</p>
-    <p class="na-action">Mostre o relatório do piloto a uma pessoa da sua equipe ou a um cliente. Leva cinco minutos e testa se ele se explica sozinho.</p>
-    <p class="na-hook">Continua no Use Both, no claudex e no curso Claude → Codex.</p>
-  </div>
-</div>
-<nav class="lnav"><a href="#aula-29">← aula anterior</a><a class="next" href="#trilha">voltar à trilha →</a></nav>
-<p class="aula-pe">Aula 30 · Dev com IA v6.2 · ARCKHÉ AI</p>
-</div>
-<script type="application/json" id="cards-30">
+Comparação: &lt;coluna "Jeito antigo (min)" da planilha; se for estimativa, escreva "estimado"&gt;
+Decisão: &lt;ampliar, ajustar ou parar&gt; · Motivo: &lt; &gt; · Revisar em: &lt;data&gt;</pre></div><ol class="psteps"><li><label><input type="checkbox" data-ptask="1"><span>Crie <code>relatorio-piloto.md</code> na pasta do piloto e cole o molde.</span></label></li><li><label><input type="checkbox" data-ptask="2"><span>Preencha as cinco primeiras linhas copiando do briefing e da planilha.</span></label></li><li><label><input type="checkbox" data-ptask="3"><span>Escolha ampliar, ajustar ou parar, pelo quadro "Quando escolher cada saída".</span></label></li><li><label><input type="checkbox" data-ptask="4"><span>Escreva o motivo em uma frase e marque a data da revisão na agenda.</span></label></li></ol><p class="pdone">Você fechou o piloto com uma decisão que outra pessoa entende e confere.</p></section><div class="fecho"><div class="cola"><p class="k">Cola da aula</p><h3>Fechar o piloto</h3><ol><li><span><b>Uma página</b>tarefa, critérios, problemas, custo, comparação e decisão.</span></li><li><span><b>Três saídas</b>ampliar, ajustar ou parar, todas com motivo.</span></li><li><span><b>Revisão marcada</b>a decisão tem data para ser revista.</span></li></ol></div><div class="next-action"><p class="nak">Seu próximo passo</p><p class="na-win">Você terminou o curso com um método testado na sua própria tarefa: um faz, o outro confere, e você decide.</p><p class="na-action">Mostre o relatório do piloto a uma pessoa da sua equipe ou a um cliente. Leva cinco minutos e testa se ele se explica sozinho.</p><p class="na-hook">Continua no Use Both, no claudex e no curso Claude → Codex.</p></div></div><nav class="lnav"><a href="#aula-29">← aula anterior</a><a class="next" href="#trilha">voltar à trilha →</a></nav><p class="aula-pe">Aula 30 · Dev com IA v6.2 · ARCKHÉ AI</p></div><script type="application/json" id="cards-30">
 [
-  {"front":"O piloto passou nos critérios, mas a revisêo de uma etapa gastou muito e nêo achou nada. Qual saída?","back":"Ajustar: repetir tirando ou barateando aquela revisêo, e medir de novo."},
-  {"front":"O método custou mais que o jeito antigo e nêo achou nenhum problema a mais. Isso é fracasso?","back":"Nêo. Parar, com o motivo registrado, também é resultado do piloto."},
-  {"front":"Uma IA resumiu o seu relatório e sugeriu ampliar. Quem decide?","back":"Você, que responde pelo trabalho. A IA pode conferir os números; a decisêo e a data de revisêo sêo suas."}
+{"front":"O piloto passou nos critérios, mas a revisão de uma etapa gastou muito e não achou nada. Qual saída?","back":"Ajustar: repetir tirando ou barateando aquela revisão, e medir de novo."},
+{"front":"O método custou mais que o jeito antigo e não achou nenhum problema a mais. Isso é fracasso?","back":"Não. Parar, com o motivo registrado, também é resultado do piloto."},
+{"front":"Uma IA resumiu o seu relatório e sugeriu ampliar. Quem decide?","back":"Você, que responde pelo trabalho. A IA pode conferir os números; a decisão e a data de revisão são suas."}
 ]
-</script>
-</section>
+</script></section>

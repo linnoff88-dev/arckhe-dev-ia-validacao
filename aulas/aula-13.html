@@ -1,170 +1,71 @@
 <style>
 /* === ARCKHÉ Responsive === */
 @media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
+body { font-size: 15px; }
+.wrap, .container, .maxw { padding: 0 1rem; }
+h1 { font-size: 1.8rem; }
+h2 { font-size: 1.4rem; }
+h3 { font-size: 1.2rem; }
+.grid, .cols { grid-template-columns: 1fr; }
+.nav, .menu { flex-wrap: wrap; }
+.btn, .cta { width: 100%; text-align: center; }
+.hero, .banner { padding: 2rem 1rem; }
+table { display: block; overflow-x: auto; }
+pre { font-size: 0.8rem; overflow-x: auto; }
+img, video { max-width: 100%; height: auto; }
 }
 @media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
+body { font-size: 14px; }
+h1 { font-size: 1.5rem; }
+h2 { font-size: 1.2rem; }
+.grid, .cols { grid-template-columns: 1fr; }
+.btn, .cta { padding: 0.7rem 1rem; }
 }
 @media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+.wrap, .container { max-width: 1100px; margin: 0 auto; }
 }
 /* Viewport meta (se não existir) */
-</style>
-<section class="view" id="v-aula-13" data-aula="13" data-tempo="15min">
-<div class="aula">
-<header class="a-hero">
-  <p class="kicker">Módulo 3 · Aula 3 de 5</p>
-  <h1>O revisor recebe o diff, <em>nêo o resumo</em></h1>
-  <figure class="cena"><img src="assets/img/aula-13.webp" width="1280" height="720" alt="Um desenvolvedor entrega a uma colega uma pasta com três folhas separadas por clipes: o pedido, a lista de mudanças e o resultado das conferências."></figure>
-  <p class="promise">Você consegue pedir ao outro modelo a revisêo de uma etapa com o pacote certo: briefing, diff e o resultado das suas conferências.</p>
-  <p class="why">Na aula anterior a IA entregou uma etapa. Se o revisor recebe só "eu fiz isso", ele revisa uma frase. Com o pacote certo, ele revisa o trabalho e aponta a linha exata do problema.</p>
-  <div class="em1min">
-    <p class="k">Em 1 minuto</p>
-    <ol>
-      <li>O pacote do revisor tem três partes: briefing, diff e resultado das conferências.</li>
-      <li>Peça achados com onde, o que falha, impacto e a menor correçêo.</li>
-      <li>Revisor só lê: ele aponta, nêo altera arquivo.</li>
-    </ol>
-  </div>
-</header>
-
-<section class="step" data-kind="ferramenta">
-  <h2><span class="n">1</span>O pacote do revisor tem três partes</h2>
-  <p>A <span class="gterm" data-gl="revisao-cruzada" data-def="Um modelo faz o trabalho e outro modelo, ou outra conversa, examina o resultado real apontando falhas com evidência.">revisêo cruzada</span> de uma etapa precisa de três coisas. O <span class="gterm" data-gl="briefing" data-def="Arquivo curto com objetivo, escopo, critérios de aceite e limites de uma tarefa. Os dois modelos leem o mesmo.">briefing</span>, para saber o que era pedido. O <span class="gterm" data-gl="diff" data-def="A lista do que mudou entre duas versões de um arquivo: linhas que saíram (com −) e linhas que entraram (com +).">diff</span>, para ver o que mudou. E o que você conferiu, com o resultado.</p>
-  <p data-ex="desenvolvedor">Rafael anota as conferências da etapa num arquivo <code>conferencias.txt</code>: "3 campos aparecem: sim. Telefone recusa letras: sim." Essa folha vai junto para o revisor.</p>
-  <figure class="largo">
-    <div class="janela">
-      <div class="tela-top"><i></i><i></i><i></i><span>Pasta do piloto · pacote da revisêo</span></div>
-      <div class="janela-body">
-        <div class="item doc"><span class="pin">1</span> briefing.md · o que era pedido</div>
-        <div class="item doc"><span class="pin">2</span> mudanca.diff · o que mudou, linha a linha</div>
-        <div class="item doc"><span class="pin">3</span> conferencias.txt · o que você conferiu e o que deu</div>
-      </div>
-    </div>
-    <ol class="passos">
-      <li><span class="pin">1</span><span>O mesmo briefing que quem fez recebeu.</span></li>
-      <li><span class="pin">2</span><span>A mudança real, gerada pelo Git.</span></li>
-      <li><span class="pin">3</span><span>Evidência, nêo opiniêo.</span></li>
-    </ol>
-  </figure>
-</section>
-
-<section class="step" data-kind="ferramenta">
-  <h2><span class="n">2</span>Com o pacote, o revisor acha o que falta</h2>
-  <p>Com o resumo, o revisor tende a concordar. Com o pacote, ele compara o pedido com a mudança e com o que foi conferido. Aí aparece o critério que ninguém testou.</p>
-  <p data-ex="desenvolvedor">Rafael mandou o pacote da etapa 1 ao Codex. A revisêo notou que o <code>conferencias.txt</code> dizia "sim" para o telefone sem dizer como foi conferido.</p>
-  <figure class="largo">
-    <div class="tela">
-      <div class="tela-top"><i></i><i></i><i></i><span>Revisêo da etapa 1</span></div>
-      <div class="tela-caso" data-rotulo="Com o resumo">
-        <div class="tela-body">
-          <p class="msg eu"><span class="quem">Rafael</span>O Claude disse que fez os campos do formulário. Está bom?</p>
-          <p class="msg ia falha"><span class="quem">Codex</span>Parece adequado. Campos de formulário sêo uma mudança simples.</p>
-        </div>
-        <p class="tela-nota ruim">O revisor aprovou uma frase.</p>
-      </div>
-      <div class="tela-caso" data-rotulo="Com o pacote">
-        <div class="tela-body">
-          <p class="msg eu"><span class="quem">Rafael</span>Leia briefing.md, mudanca.diff e conferencias.txt. Liste os achados. Para cada achado: onde, o que falha, impacto e a menor correçêo. Nêo altere arquivos.</p>
-          <p class="msg ia ok"><span class="quem">Codex</span>Achado 1. Onde: conferencias.txt, linha "Telefone recusa letras: sim". Falha: nêo diz como foi conferido. Impacto: médio. Menor correçêo: digitar letras no telefone, tentar enviar e anotar o que apareceu.</p>
-        </div>
-        <p class="tela-nota bom">O achado aponta o arquivo, a linha e a correçêo.</p>
-      </div>
-    </div>
-    <figcaption><b>Toque ou clique nos dois botões do quadro</b> e compare as duas revisões.</figcaption>
-  </figure>
-</section>
-
-<section class="step" data-kind="ferramenta">
-  <h2><span class="n">3</span>Montar e enviar o pacote</h2>
-  <p>Antes do <span class="gterm" data-gl="commit" data-def="Uma versêo salva no Git, com data e uma frase dizendo o que mudou.">commit</span>, a versêo salva, peça ao <span class="gterm" data-gl="git" data-def="Programa de controle de versões: guarda cada mudança dos arquivos de uma pasta, para você ver o que mudou e voltar atrás. O módulo 3 ensina o necessário.">Git</span> o diff num arquivo, pelo <span class="gterm" data-gl="terminal" data-def="Janela de texto em que você digita comandos para o computador executar e lê a resposta.">terminal</span>. Depois chame o outro <span class="gterm" data-gl="modelo" data-def="O programa de IA que lê o seu pedido e escreve a resposta, como o Claude ou o GPT. Outro modelo = outra IA; uma conversa nova do mesmo assistente também serve como segundo olhar.">modelo</span> em modo só leitura, com a resposta gravada em arquivo.</p>
-  <p>Pelo app, o caminho é o mesmo em palavras. Peça a quem fez: "rode git add -A e grave o git diff --staged em mudanca.diff". Depois abra uma conversa nova, no outro assistente ou no mesmo, e cite os três arquivos. No app, "nêo altere arquivos" é um pedido, nêo uma trava: depois, confira no <code>git status</code> que nada mudou.</p>
-  <p data-ex="analista">Carla faz tudo pelo app. O Codex fez a etapa; o chat de IA, numa conversa nova, recebe os três arquivos anexados pelo clipe. Se o chat recusar o .diff, ela renomeia para mudanca.txt.</p>
-  <figure class="largo"><div class="terminal"><div class="tela-top"><i></i><i></i><i></i><span>Terminal · pasta do piloto</span></div>
-<pre><code><span class="pr">$</span> git add -A
+/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style><section class="view" id="v-aula-13" data-aula="13" data-tempo="15min"><div class="aula"><header class="a-hero"> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script><p class="kicker">Módulo 3 · Aula 3 de 5</p><h1>O revisor recebe o diff, <em>não o resumo</em></h1><figure class="cena"><img src="https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/aulas/" width="1280" height="720" alt="Um desenvolvedor entrega a uma colega uma pasta com três folhas separadas por clipes: o pedido, a lista de mudanças e o resultado das conferências."></figure><p class="promise">Você consegue pedir ao outro modelo a revisão de uma etapa com o pacote certo: briefing, diff e o resultado das suas conferências.</p><p class="why">Na aula anterior a IA entregou uma etapa. Se o revisor recebe só "eu fiz isso", ele revisa uma frase. Com o pacote certo, ele revisa o trabalho e aponta a linha exata do problema.</p><div class="em1min"><p class="k">Em 1 minuto</p><ol><li>O pacote do revisor tem três partes: briefing, diff e resultado das conferências.</li><li>Peça achados com onde, o que falha, impacto e a menor correção.</li><li>Revisor só lê: ele aponta, não altera arquivo.</li></ol></div></header><section class="step" data-kind="ferramenta"><h2><span class="n">1</span>O pacote do revisor tem três partes</h2><p>A <span class="gterm" data-gl="revisao-cruzada" data-def="Um modelo faz o trabalho e outro modelo, ou outra conversa, examina o resultado real apontando falhas com evidência.">revisão cruzada</span> de uma etapa precisa de três coisas. O <span class="gterm" data-gl="briefing" data-def="Arquivo curto com objetivo, escopo, critérios de aceite e limites de uma tarefa. Os dois modelos leem o mesmo.">briefing</span>, para saber o que era pedido. O <span class="gterm" data-gl="diff" data-def="A lista do que mudou entre duas versões de um arquivo: linhas que saíram (com −) e linhas que entraram (com +).">diff</span>, para ver o que mudou. E o que você conferiu, com o resultado.</p><p data-ex="desenvolvedor">Rafael anota as conferências da etapa num arquivo <code>conferencias.txt</code>: "3 campos aparecem: sim. Telefone recusa letras: sim." Essa folha vai junto para o revisor.</p><figure class="largo"><div class="janela"><div class="tela-top"><i></i><i></i><i></i><span>Pasta do piloto · pacote da revisão</span></div><div class="janela-body"><div class="item doc"><span class="pin">1</span> briefing.md · o que era pedido</div><div class="item doc"><span class="pin">2</span> mudanca.diff · o que mudou, linha a linha</div><div class="item doc"><span class="pin">3</span> conferencias.txt · o que você conferiu e o que deu</div></div></div><ol class="passos"><li><span class="pin">1</span><span>O mesmo briefing que quem fez recebeu.</span></li><li><span class="pin">2</span><span>A mudança real, gerada pelo Git.</span></li><li><span class="pin">3</span><span>Evidência, não opinião.</span></li></ol></figure></section><section class="step" data-kind="ferramenta"><h2><span class="n">2</span>Com o pacote, o revisor acha o que falta</h2><p>Com o resumo, o revisor tende a concordar. Com o pacote, ele compara o pedido com a mudança e com o que foi conferido. Aí aparece o critério que ninguém testou.</p><p data-ex="desenvolvedor">Rafael mandou o pacote da etapa 1 ao Codex. A revisão notou que o <code>conferencias.txt</code> dizia "sim" para o telefone sem dizer como foi conferido.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Revisão da etapa 1</span></div><div class="tela-caso" data-rotulo="Com o resumo"><div class="tela-body"><p class="msg eu"><span class="quem">Rafael</span>O Claude disse que fez os campos do formulário. Está bom?</p><p class="msg ia falha"><span class="quem">Codex</span>Parece adequado. Campos de formulário são uma mudança simples.</p></div><p class="tela-nota ruim">O revisor aprovou uma frase.</p></div><div class="tela-caso" data-rotulo="Com o pacote"><div class="tela-body"><p class="msg eu"><span class="quem">Rafael</span>Leia briefing.md, mudanca.diff e conferencias.txt. Liste os achados. Para cada achado: onde, o que falha, impacto e a menor correção. Não altere arquivos.</p><p class="msg ia ok"><span class="quem">Codex</span>Achado 1. Onde: conferencias.txt, linha "Telefone recusa letras: sim". Falha: não diz como foi conferido. Impacto: médio. Menor correção: digitar letras no telefone, tentar enviar e anotar o que apareceu.</p></div><p class="tela-nota bom">O achado aponta o arquivo, a linha e a correção.</p></div></div><figcaption><b>Toque ou clique nos dois botões do quadro</b> e compare as duas revisões.</figcaption></figure></section><section class="step" data-kind="ferramenta"><h2><span class="n">3</span>Montar e enviar o pacote</h2><p>Antes do <span class="gterm" data-gl="commit" data-def="Uma versão salva no Git, com data e uma frase dizendo o que mudou.">commit</span>, a versão salva, peça ao <span class="gterm" data-gl="git" data-def="Programa de controle de versões: guarda cada mudança dos arquivos de uma pasta, para você ver o que mudou e voltar atrás. O módulo 3 ensina o necessário.">Git</span> o diff num arquivo, pelo <span class="gterm" data-gl="terminal" data-def="Janela de texto em que você digita comandos para o computador executar e lê a resposta.">terminal</span>. Depois chame o outro <span class="gterm" data-gl="modelo" data-def="O programa de IA que lê o seu pedido e escreve a resposta, como o Claude ou o GPT. Outro modelo = outra IA; uma conversa nova do mesmo assistente também serve como segundo olhar.">modelo</span> em modo só leitura, com a resposta gravada em arquivo.</p><p>Pelo app, o caminho é o mesmo em palavras. Peça a quem fez: "rode git add -A e grave o git diff --staged em mudanca.diff". Depois abra uma conversa nova, no outro assistente ou no mesmo, e cite os três arquivos. No app, "não altere arquivos" é um pedido, não uma trava: depois, confira no <code>git status</code> que nada mudou.</p><p data-ex="analista">Carla faz tudo pelo app. O Codex fez a etapa; o chat de IA, numa conversa nova, recebe os três arquivos anexados pelo clipe. Se o chat recusar o .diff, ela renomeia para mudanca.txt.</p><figure class="largo"><div class="terminal"><div class="tela-top"><i></i><i></i><i></i><span>Terminal · pasta do piloto</span></div><pre><code><span class="pr">$</span> git add -A
 <span class="pr">$</span> git diff --staged --output=mudanca.diff
-<span class="pr">$</span> codex exec --sandbox read-only -o review.md "Leia briefing.md, mudanca.diff e conferencias.txt. Liste os achados. Para cada achado: onde, o que falha, impacto e a menor correçêo. Nêo altere arquivos."</code></pre>
-<p class="tela-nota">As duas primeiras linhas preparam tudo, inclusive arquivos novos, e gravam o diff. A terceira chama o Codex só para ler, e a resposta fica em review.md. No Claude: <code>claude -p --permission-mode plan "…mesmo pedido…" &gt; review-claude.md</code>. No Windows, prefira o PowerShell 7 ou o app para esse <code>&gt;</code>, que no PowerShell antigo pode estragar os acentos.</p></div>
-  <figcaption>"read-only" e "plan" sêo travas: o revisor nêo consegue mudar nenhum arquivo.</figcaption></figure>
-  <div class="calma"><p><span class="k">Se travou aqui, é normal</span>O comando longo assusta? Copie, troque só os nomes de arquivo se forem outros, e cole. Ou siga o caminho pelo app, que chega no mesmo lugar.</p></div>
-</section>
-
-<section class="step" data-kind="ferramenta">
-  <h2><span class="n">4</span>Achado útil tem quatro partes</h2>
-  <p>"Pode melhorar" nêo ajuda ninguém. Peça cada achado com onde está, o que falha, o impacto e a menor correçêo. Assim você decide rápido o que corrigir.</p>
-  <p data-ex="analista">Carla recebeu um achado vago sobre a etapa de soma. Pediu de novo, nas quatro partes, e veio o ponto exato: a linha da soma, onde a cidade com e sem acento virava duas.</p>
-  <figure class="largo">
-    <div class="lado">
-      <div class="antes"><span class="rot">Achado vago</span><p>"A soma por cidade pode ter inconsistências."</p></div>
-      <div class="depois"><span class="rot">Achado útil</span><p><b>Onde:</b> juntar.py, linha da soma. <b>Falha:</b> "Sêo Paulo" e "Sao Paulo" viram duas cidades. <b>Impacto:</b> total dividido. <b>Correçêo:</b> tirar acentos antes de somar.</p></div>
-    </div>
-  </figure>
-</section>
-
-<section class="practice" data-mode="prompt">
-  <p class="pk">Pratique agora <span class="pcount">0/3</span></p>
-  <h3 class="ph">Peça a revisêo da sua etapa 1</h3>
-  <p class="pgoal">Pronto quando você tiver um review com pelo menos um achado nas quatro partes, ou a frase "nenhuma falha encontrada" com o que foi lido. Cerca de 10 minutos, no computador.</p>
-  <p class="psafe">O revisor só lê. Só tem um assistente? Abra uma conversa nova nele para revisar. Nêo fez a etapa da aula 12? Revise o diff do briefing, da aula 11.</p>
-  <div class="pcodewrap"><button class="pcopy" type="button">copiar</button><pre class="pcode">Leia briefing.md, mudanca.diff e conferencias.txt.
+<span class="pr">$</span> codex exec --sandbox read-only -o review.md "Leia briefing.md, mudanca.diff e conferencias.txt. Liste os achados. Para cada achado: onde, o que falha, impacto e a menor correção. Não altere arquivos."</code></pre><p class="tela-nota">As duas primeiras linhas preparam tudo, inclusive arquivos novos, e gravam o diff. A terceira chama o Codex só para ler, e a resposta fica em review.md. No Claude: <code>claude -p --permission-mode plan "…mesmo pedido…" &gt; review-claude.md</code>. No Windows, prefira o PowerShell 7 ou o app para esse <code>&gt;</code>, que no PowerShell antigo pode estragar os acentos.</p></div><figcaption>"read-only" e "plan" são travas: o revisor não consegue mudar nenhum arquivo.</figcaption></figure><div class="calma"><p><span class="k">Se travou aqui, é normal</span>O comando longo assusta? Copie, troque só os nomes de arquivo se forem outros, e cole. Ou siga o caminho pelo app, que chega no mesmo lugar.</p></div></section><section class="step" data-kind="ferramenta"><h2><span class="n">4</span>Achado útil tem quatro partes</h2><p>"Pode melhorar" não ajuda ninguém. Peça cada achado com onde está, o que falha, o impacto e a menor correção. Assim você decide rápido o que corrigir.</p><p data-ex="analista">Carla recebeu um achado vago sobre a etapa de soma. Pediu de novo, nas quatro partes, e veio o ponto exato: a linha da soma, onde a cidade com e sem acento virava duas.</p><figure class="largo"><div class="lado"><div class="antes"><span class="rot">Achado vago</span><p>"A soma por cidade pode ter inconsistências."</p></div><div class="depois"><span class="rot">Achado útil</span><p><b>Onde:</b> juntar.py, linha da soma. <b>Falha:</b> "São Paulo" e "Sao Paulo" viram duas cidades. <b>Impacto:</b> total dividido. <b>Correção:</b> tirar acentos antes de somar.</p></div></div></figure></section><section class="practice" data-mode="prompt"><p class="pk">Pratique agora <span class="pcount">0/3</span></p><h3 class="ph">Peça a revisão da sua etapa 1</h3><p class="pgoal">Pronto quando você tiver um review com pelo menos um achado nas quatro partes, ou a frase "nenhuma falha encontrada" com o que foi lido. Cerca de 10 minutos, no computador.</p><p class="psafe">O revisor só lê. Só tem um assistente? Abra uma conversa nova nele para revisar. Não fez a etapa da aula 12? Revise o diff do briefing, da aula 11.</p><div class="pcodewrap"><button class="pcopy" type="button">copiar</button><pre class="pcode">Leia briefing.md, mudanca.diff e conferencias.txt.
 Revise a etapa &lt;número&gt; contra os critérios do briefing.
-Para cada falha: onde, o que falha, impacto (alto, médio, baixo) e a menor correçêo.
-Se nêo achar falha, diga o que leu para concluir isso.
-Nêo altere arquivos.</pre></div>
-  <ol class="psteps">
-    <li><label><input type="checkbox" data-ptask="1"> <span>Crie o arquivo <code>conferencias.txt</code> na pasta do piloto, do mesmo jeito que criou o briefing na aula 5, e anote uma linha por critério: o que conferiu e o resultado.</span></label></li>
-    <li><label><input type="checkbox" data-ptask="2"> <span>Antes do commit, gere o <code>mudanca.diff</code> com <code>git add -A</code> e <code>git diff --staged --output=mudanca.diff</code>, pelo terminal ou pedindo ao assistente. Se ele vier vazio, a etapa já virou commit: peça o diff do último commit com <code>git show --output=mudanca.diff</code>.</span></label></li>
-    <li><label><input type="checkbox" data-ptask="3"> <span>Envie o molde ao outro modelo (ou a uma conversa nova) e salve a resposta como <code>review.md</code>.</span></label></li>
-  </ol>
-  <p class="pdone">Você já pede revisêo do trabalho real, com evidência em cada achado.</p>
-</section>
-
-<div class="fecho">
-  <div class="cola">
-    <p class="k">Cola da aula</p>
-    <h3>Revisêo do diff</h3>
-    <ol>
-      <li><span><b>Pacote</b>briefing, mudanca.diff e conferencias.txt.</span></li>
-      <li><span><b>Só leitura</b>read-only no Codex, plan no Claude; no app, confira no git status.</span></li>
-      <li><span><b>Quatro partes</b>onde, falha, impacto, menor correçêo.</span></li>
-    </ol>
-  </div>
-  <div class="next-action">
-    <p class="nak">Seu próximo passo</p>
-    <p class="na-win">Você já monta o pacote que torna a revisêo cruzada útil.</p>
-    <p class="na-action">Crie o <code>conferencias.txt</code> na pasta do piloto e anote, em uma linha por critério, o que conferiu hoje.</p>
-    <p class="na-hook">Na próxima aula: e quando a mudança é uma imagem, e nêo uma linha de texto?</p>
-  </div>
-</div>
-<details class="complementar">
-  <summary>Material complementar · De onde vem esta aula<small>Aprofundamento do tópico. Nêo conta no tempo da aula.</small></summary>
-  <section class="comp-sec"><h3>Nível 3 do kit Use Both</h3><p>"Dividir construir e revisar": um assistente constrói à parte da versêo que funciona; o outro revisa o diff com o briefing e o resultado dos testes. Testes e a sua aprovaçêo decidem o que entra. O revisor recebe o mesmo briefing e o artefato real, nunca um resumo vago do que o primeiro fez.</p><h3>Três formas de ligar Claude e Codex</h3><p>Segundo o vídeo que acompanha o kit: o complemento oficial do Codex para o Claude Code; uma linha de comando chamando a outra, com a resposta salva num arquivo; ou um pedido de mudança num site de código, que o outro modelo revisa.</p>
-    <p class="comp-fontes">Fontes: <a href="https://linnoff88-dev.github.io/arckhe-ai/">Área Codex + Claude — Eventos ARCKHÉ</a> · <a href="https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/" do Use Both</a></p></section>
-</details>
-<nav class="lnav"><a href="#aula-12">← aula anterior</a><a class="next" href="#aula-14">próxima aula →</a></nav>
-<p class="aula-pe">Aula 13 · Dev com IA v6.2 · ARCKHÉ AI</p>
-</div>
-<script type="application/json" id="cards-13">
+Para cada falha: onde, o que falha, impacto (alto, médio, baixo) e a menor correção.
+Se não achar falha, diga o que leu para concluir isso.
+Não altere arquivos.</pre></div><ol class="psteps"><li><label><input type="checkbox" data-ptask="1"><span>Crie o arquivo <code>conferencias.txt</code> na pasta do piloto, do mesmo jeito que criou o briefing na aula 5, e anote uma linha por critério: o que conferiu e o resultado.</span></label></li><li><label><input type="checkbox" data-ptask="2"><span>Antes do commit, gere o <code>mudanca.diff</code> com <code>git add -A</code> e <code>git diff --staged --output=mudanca.diff</code>, pelo terminal ou pedindo ao assistente. Se ele vier vazio, a etapa já virou commit: peça o diff do último commit com <code>git show --output=mudanca.diff</code>.</span></label></li><li><label><input type="checkbox" data-ptask="3"><span>Envie o molde ao outro modelo (ou a uma conversa nova) e salve a resposta como <code>review.md</code>.</span></label></li></ol><p class="pdone">Você já pede revisão do trabalho real, com evidência em cada achado.</p></section><div class="fecho"><div class="cola"><p class="k">Cola da aula</p><h3>Revisão do diff</h3><ol><li><span><b>Pacote</b>briefing, mudanca.diff e conferencias.txt.</span></li><li><span><b>Só leitura</b>read-only no Codex, plan no Claude; no app, confira no git status.</span></li><li><span><b>Quatro partes</b>onde, falha, impacto, menor correção.</span></li></ol></div><div class="next-action"><p class="nak">Seu próximo passo</p><p class="na-win">Você já monta o pacote que torna a revisão cruzada útil.</p><p class="na-action">Crie o <code>conferencias.txt</code> na pasta do piloto e anote, em uma linha por critério, o que conferiu hoje.</p><p class="na-hook">Na próxima aula: e quando a mudança é uma imagem, e não uma linha de texto?</p></div></div><details class="complementar"><summary>Material complementar · De onde vem esta aula<small>Aprofundamento do tópico. Não conta no tempo da aula.</small></summary><section class="comp-sec"><h3>Nível 3 do kit Use Both</h3><p>"Dividir construir e revisar": um assistente constrói à parte da versão que funciona; o outro revisa o diff com o briefing e o resultado dos testes. Testes e a sua aprovação decidem o que entra. O revisor recebe o mesmo briefing e o artefato real, nunca um resumo vago do que o primeiro fez.</p><h3>Três formas de ligar Claude e Codex</h3><p>Segundo o vídeo que acompanha o kit: o complemento oficial do Codex para o Claude Code; uma linha de comando chamando a outra, com a resposta salva num arquivo; ou um pedido de mudança num site de código, que o outro modelo revisa.</p><p class="comp-fontes">Fontes: <a href="https://linnoff88-dev.github.io/arckhe-ai/">Área Codex + Claude — Eventos ARCKHÉ</a> · <a href="https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/" do Use Both</a></p></section></details><nav class="lnav"><a href="#aula-12">← aula anterior</a><a class="next" href="#aula-14">próxima aula →</a></nav><p class="aula-pe">Aula 13 · Dev com IA v6.2 · ARCKHÉ AI</p></div><script type="application/json" id="cards-13">
 [
-  {"front":"O revisor aprovou dizendo \"mudança simples\". O que provavelmente faltou no pedido?","back":"O pacote: briefing, diff e o que foi conferido. Sem ele, o revisor avalia uma descriçêo, nêo o trabalho."},
-  {"front":"O mudanca.diff veio vazio. O que provavelmente aconteceu?","back":"A etapa já tinha virado commit, ou faltou o git add -A antes do git diff --staged. O diff sai antes do commit."},
-  {"front":"Você revisa pelo app, sem terminal. Como sabe que o revisor nêo mexeu em nada?","back":"Olhando o git status depois: pelo app, \"nêo altere arquivos\" é só um pedido, nêo uma trava."}
+{"front":"O revisor aprovou dizendo \"mudança simples\". O que provavelmente faltou no pedido?","back":"O pacote: briefing, diff e o que foi conferido. Sem ele, o revisor avalia uma descrição, não o trabalho."},
+{"front":"O mudanca.diff veio vazio. O que provavelmente aconteceu?","back":"A etapa já tinha virado commit, ou faltou o git add -A antes do git diff --staged. O diff sai antes do commit."},
+{"front":"Você revisa pelo app, sem terminal. Como sabe que o revisor não mexeu em nada?","back":"Olhando o git status depois: pelo app, \"não altere arquivos\" é só um pedido, não uma trava."}
 ]
-</script>
-</section>
+</script></section>

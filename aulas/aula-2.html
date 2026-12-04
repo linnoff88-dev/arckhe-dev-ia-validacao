@@ -1,179 +1,65 @@
 <style>
 /* === ARCKHÉ Responsive === */
 @media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
+body { font-size: 15px; }
+.wrap, .container, .maxw { padding: 0 1rem; }
+h1 { font-size: 1.8rem; }
+h2 { font-size: 1.4rem; }
+h3 { font-size: 1.2rem; }
+.grid, .cols { grid-template-columns: 1fr; }
+.nav, .menu { flex-wrap: wrap; }
+.btn, .cta { width: 100%; text-align: center; }
+.hero, .banner { padding: 2rem 1rem; }
+table { display: block; overflow-x: auto; }
+pre { font-size: 0.8rem; overflow-x: auto; }
+img, video { max-width: 100%; height: auto; }
 }
 @media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
+body { font-size: 14px; }
+h1 { font-size: 1.5rem; }
+h2 { font-size: 1.2rem; }
+.grid, .cols { grid-template-columns: 1fr; }
+.btn, .cta { padding: 0.7rem 1rem; }
 }
 @media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+.wrap, .container { max-width: 1100px; margin: 0 auto; }
 }
 /* Viewport meta (se não existir) */
-</style>
-<section class="view" id="v-aula-2" data-aula="2" data-tempo="12min">
-<div class="aula">
-<header class="a-hero">
-  <p class="kicker">Módulo 1 · Aula 2 de 5</p>
-  <h1>Duas IAs concordando <em>nêo é prova</em></h1>
-  <figure class="cena"><img src="assets/img/aula-2.webp" width="1280" height="720" alt="Uma analista de operações confere à mêo, com uma calculadora de mesa, uma linha de um relatório impresso que dois modelos já tinham aprovado."></figure>
-  <p class="promise">Você consegue dizer o que fecha a conferência de um trabalho além da opiniêo de um segundo modelo.</p>
-  <p class="why">Pedir a outro modelo que revise é um bom passo. O risco é parar aí: "o outro também aprovou, entêo está certo". Duas calculadoras com o mesmo número errado digitado dêo o mesmo resultado errado.</p>
-  <div class="em1min">
-    <p class="k">Em 1 minuto</p>
-    <ol>
-      <li>Um modelo diferente acha falhas que o autor nêo vê.</li>
-      <li>Mas os dois podem errar juntos, se leram a mesma coisa errada.</li>
-      <li>Quem fecha: critério de aceite, teste no resultado real e a sua decisêo.</li>
-    </ol>
-  </div>
-</header>
-
-<section class="step" data-kind="fundamento">
-  <h2><span class="n">1</span>Quem escreveu tende a aprovar o que escreveu</h2>
-  <p>Quando você pede ao mesmo <span class="gterm" data-gl="modelo" data-def="O programa de IA que lê o seu pedido e escreve a resposta, como o Claude ou o GPT. Outro modelo = outra IA; uma conversa nova do mesmo assistente também serve como segundo olhar.">modelo</span>, na mesma conversa, que revise o próprio trabalho, ele costuma concordar consigo mesmo. Um modelo diferente, ou uma conversa nova, olha com menos apego.</p>
-  <p>Só tem um assistente? Abra uma conversa nova nele: já é um olhar com menos apego. Outro modelo é melhor ainda. O curso chama isso de <span class="gterm" data-gl="revisao-cruzada" data-def="Um modelo faz o trabalho e outro modelo, ou outra conversa, examina o resultado real apontando falhas com evidência.">revisêo cruzada</span>: um faz, o outro confere.</p>
-  <p data-ex="desenvolvedor">Rafael pediu ao Claude o plano de uma área de acesso com senha para o site da clínica. Depois pediu ao Codex que lesse o mesmo plano e apontasse falhas.</p>
-  <figure class="largo">
-    <div class="tela">
-      <div class="tela-top"><i></i><i></i><i></i><span>Revisêo do plano</span></div>
-      <div class="tela-caso" data-rotulo="Mesma conversa">
-        <div class="tela-body">
-          <p class="msg eu"><span class="quem">Rafael</span>Revise o plano que você acabou de escrever.</p>
-          <p class="msg ia falha"><span class="quem">Claude</span>O plano está completo e cobre os requisitos. Nêo vejo ajustes necessários.</p>
-        </div>
-        <p class="tela-nota ruim">Quem escreveu, na mesma conversa, confirmou o próprio plano.</p>
-      </div>
-      <div class="tela-caso" data-rotulo="Outro modelo">
-        <div class="tela-body">
-          <p class="msg eu"><span class="quem">Rafael</span>Leia o plano abaixo e aponte falhas, com o trecho que mostra cada uma.</p>
-          <p class="msg ia ok"><span class="quem">Codex</span>Falha 1: o plano nêo diz o que acontece quando a pessoa erra a senha várias vezes. Onde: a parte "Entrada" do plano lista só e-mail, senha e o botêo entrar.</p>
-        </div>
-        <p class="tela-nota bom">Um olhar de fora achou um caso que o autor nêo previu.</p>
-      </div>
-    </div>
-    <figcaption><b>Toque ou clique nos dois botões do quadro</b> e compare as duas revisões.</figcaption>
-  </figure>
-</section>
-
-<section class="step" data-kind="fundamento">
-  <h2><span class="n">2</span>Os dois podem errar juntos</h2>
-  <p>A revisêo cruzada acha falhas. Ela nêo garante que nêo sobrou nenhuma. Se os dois modelos leram o mesmo dado errado, os dois vêo concordar com o erro.</p>
-  <p data-ex="analista">Carla pediu a um modelo a fórmula do prazo médio de transporte, da saída do armazém até a entrega. O segundo modelo revisou e aprovou. Os dois contaram a partir da data do pedido, e nêo da data de saída do armazém.</p>
-  <figure class="largo">
-    <div class="lado">
-      <div class="antes"><span class="rot">Dois aprovaram</span><p><b>O que Carla tinha:</b> a fórmula e o "está correta" dos dois modelos.</p><p><b>O que aconteceu:</b> o prazo de transporte saiu dois dias maior que o real.</p></div>
-      <div class="depois"><span class="rot">Conferiu no real</span><p><b>O que Carla fez:</b> calculou à mêo três pedidos e comparou com a fórmula.</p><p><b>O que aconteceu:</b> a diferença apareceu no primeiro pedido.</p></div>
-      <p class="saldo"><b>Saldo:</b> três contas à mêo pegaram o que duas revisões deixaram passar.</p>
-    </div>
-  </figure>
-  <div class="calma"><p><span class="k">Se travou aqui, é normal</span>Entêo a revisêo nêo serve? Serve, e muito. Ela só nêo é a última palavra. Pense nela como mais um par de olhos, nêo como o carimbo final.</p></div>
-</section>
-
-<section class="step" data-kind="fundamento">
-  <h2><span class="n">3</span>O que fecha a conferência</h2>
-  <p>Três coisas fecham o ciclo, e nenhuma é a opiniêo de um modelo. O <span class="gterm" data-gl="criterio-de-aceite" data-def="Frase escrita antes do trabalho que diz como você vai conferir que ficou pronto. Ex.: 'a mensagem de teste chega na caixa da recepçêo'.">critério de aceite</span> escrito antes. O teste no resultado real. A sua decisêo.</p>
-  <p data-ex="desenvolvedor">Na área de acesso da clínica, o critério de Rafael era "depois de cinco senhas erradas, aparece o aviso de esperar dez minutos". Ele testou errando a senha cinco vezes.</p>
-  <figure class="largo">
-    <div class="janela">
-      <div class="tela-top"><i></i><i></i><i></i><span>O que fecha o ciclo</span></div>
-      <div class="janela-body">
-        <div class="item doc"><span class="pin">1</span> Critério de aceite, escrito antes do trabalho</div>
-        <div class="item doc"><span class="pin">2</span> Teste no resultado real, feito por alguém</div>
-        <div class="item doc"><span class="pin">3</span> Decisêo humana: entra ou nêo entra</div>
-      </div>
-    </div>
-    <ol class="passos">
-      <li><span class="pin">1</span><span>Diz o que conferir.</span></li>
-      <li><span class="pin">2</span><span>Mostra se passou.</span></li>
-      <li><span class="pin">3</span><span>Assume a responsabilidade.</span></li>
-    </ol>
-  </figure>
-  <div class="quiz" data-answer="a">
-    <p class="qk">Teste-se</p>
-    <p class="q">Claude escreveu, Codex revisou e aprovou. O que ainda falta antes de entregar?</p>
-    <button class="opt" data-k="a" data-fb="Isso. A aprovaçêo ajuda, mas quem fecha é o teste contra o critério.">Testar contra o critério</button>
-    <button class="opt" data-k="b" data-fb="Um terceiro modelo é mais uma opiniêo. Continua faltando o teste.">Pedir um terceiro modelo</button>
-    <button class="opt" data-k="c" data-fb="Pedir de novo ao autor tende a repetir a aprovaçêo.">Pedir ao Claude revisar</button>
-    <p class="qfb" aria-live="polite"></p>
-  </div>
-</section>
-
-<section class="step" data-kind="fundamento">
-  <h2><span class="n">4</span>O revisor recebe o original, nêo um resumo</h2>
-  <p>Para a revisêo valer, o segundo modelo recebe o mesmo <span class="gterm" data-gl="briefing" data-def="Arquivo curto com objetivo, escopo, critérios de aceite e limites de uma tarefa. Os dois modelos leem o mesmo.">briefing</span> e o trabalho de verdade: o arquivo, o plano, a planilha. Nunca um resumo do que o primeiro disse que fez.</p>
-  <p data-ex="analista">Carla passou a colar o pedido original e anexar a planilha pelo clipe do chat. Antes, ela colava só a resposta da primeira IA. Num assistente de código, basta citar o arquivo pelo nome.</p>
-  <figure class="largo">
-    <div class="lado">
-      <div class="antes"><span class="rot">Resumo</span><p>"O outro modelo disse que a fórmula está certa. Confira."</p></div>
-      <div class="depois"><span class="rot">Original</span><p>O pedido inicial, a planilha e a fórmula, com: "aponte falhas com o trecho que mostra cada uma".</p></div>
-    </div>
-    <figcaption>Com o resumo, o revisor confere uma frase. Com o original, confere o trabalho.</figcaption>
-  </figure>
-</section>
-
-<section class="practice" data-mode="analise">
-  <p class="pk">Pratique agora <span class="pcount">0/3</span></p>
-  <h3 class="ph">O que ainda falta?</h3>
-  <p class="pgoal">Pronto quando você tiver respondido as três perguntas do caso. Cerca de 8 minutos, no papel ou no bloco de notas.</p>
-  <p class="psafe">É só leitura de um caso. Se duas respostas parecerem certas, escolha a que tem teste no resultado real.</p>
-  <p><b>O caso.</b> Carla pediu ao Claude uma rotina que junta as planilhas de entrega da semana. Colou a resposta no Codex com "está certo?". O Codex respondeu "sim, parece correto". Carla mandou o relatório à diretoria.</p>
-  <ol class="psteps">
-    <li><label><input type="checkbox" data-ptask="1"> <span>O que o Codex recebeu: o original ou um resumo?</span></label></li>
-    <li><label><input type="checkbox" data-ptask="2"> <span>Qual critério de aceite faltou escrever antes?</span></label></li>
-    <li><label><input type="checkbox" data-ptask="3"> <span>Que teste de cinco minutos Carla faria antes de enviar?</span></label></li>
-  </ol>
-  <details class="gabarito"><summary>Ver gabarito</summary>
-    <p>1. Só a resposta do Claude, sem as planilhas e sem o pedido original: faltou o material para conferir. 2. Algo como "o total de pedidos do relatório é igual à soma das planilhas da semana". 3. Somar a coluna de pedidos das planilhas e comparar com o total do relatório.</p>
-  </details>
-  <p class="pdone">Você já sabe o que falta quando "os dois concordaram".</p>
-</section>
-
-<div class="fecho">
-  <div class="cola">
-    <p class="k">Cola da aula</p>
-    <h3>Revisêo cruzada</h3>
-    <ol>
-      <li><span><b>Outro olhar</b>modelo diferente ou conversa nova acha o que o autor nêo vê.</span></li>
-      <li><span><b>Nêo é prova</b>dois modelos podem errar juntos.</span></li>
-      <li><span><b>Quem fecha</b>critério, teste no real e a sua decisêo.</span></li>
-    </ol>
-  </div>
-  <div class="next-action">
-    <p class="nak">Seu próximo passo</p>
-    <p class="na-win">Você já sabe usar um segundo modelo sem tratá-lo como carimbo final.</p>
-    <p class="na-action">Na próxima revisêo que pedir, mande o original e peça "falhas com o trecho que mostra cada uma". Leva dois minutos a mais.</p>
-    <p class="na-hook">Na próxima aula: se o critério de aceite fecha o ciclo, como escrever um que funcione?</p>
-  </div>
-</div>
-<details class="complementar">
-  <summary>Material complementar · De onde vem esta aula<small>Aprofundamento do tópico. Nêo conta no tempo da aula.</small></summary>
-  <section class="comp-sec"><h3>O que as fontes dizem</h3><p>A síntese do ARCKHÉ de 27 de setembro de 2026 resume assim: a revisêo cruzada ajuda a revelar problemas, mas concordância entre modelos nêo comprova que o sistema funciona. Critérios de aceite, testes e verificaçêo humana fecham o ciclo.</p><p>O kit Use Both, resumido na área Codex + Claude do Eventos ARCKHÉ, diz o mesmo no nível 1: uma IA escreve o plano, a outra critica o mesmo arquivo, só lendo, com achados com evidência e gravidade, em no máximo duas rodadas. "Duas IAs concordando nêo é prova independente."</p><h3>Por que o autorrevisor falha</h3><p>Na leitura de Mark Kashef, autor do vídeo que acompanha o kit, o modelo que escreveu o plano, ainda mais na mesma sessêo, tende a aprová-lo. Um modelo diferente, ou uma sessêo nova, dá outro resultado. É um relato do autor, sem mediçêo publicada.</p>
-    <p class="comp-fontes">Fontes: <a href="https://linnoff88-dev.github.io/arckhe-ai/">Área Codex + Claude — Eventos ARCKHÉ</a> · <a href="https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/" do Use Both</a></p></section>
-</details>
-<nav class="lnav"><a href="#aula-1">← aula anterior</a><a class="next" href="#aula-3">próxima aula →</a></nav>
-<p class="aula-pe">Aula 2 · Dev com IA v6.2 · ARCKHÉ AI</p>
-</div>
-<script type="application/json" id="cards-2">
+/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style><section class="view" id="v-aula-2" data-aula="2" data-tempo="12min"><div class="aula"><header class="a-hero"> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script><p class="kicker">Módulo 1 · Aula 2 de 5</p><h1>Duas IAs concordando <em>não é prova</em></h1><figure class="cena"><img src="https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/aulas/" width="1280" height="720" alt="Uma analista de operações confere à mão, com uma calculadora de mesa, uma linha de um relatório impresso que dois modelos já tinham aprovado."></figure><p class="promise">Você consegue dizer o que fecha a conferência de um trabalho além da opinião de um segundo modelo.</p><p class="why">Pedir a outro modelo que revise é um bom passo. O risco é parar aí: "o outro também aprovou, então está certo". Duas calculadoras com o mesmo número errado digitado dão o mesmo resultado errado.</p><div class="em1min"><p class="k">Em 1 minuto</p><ol><li>Um modelo diferente acha falhas que o autor não vê.</li><li>Mas os dois podem errar juntos, se leram a mesma coisa errada.</li><li>Quem fecha: critério de aceite, teste no resultado real e a sua decisão.</li></ol></div></header><section class="step" data-kind="fundamento"><h2><span class="n">1</span>Quem escreveu tende a aprovar o que escreveu</h2><p>Quando você pede ao mesmo <span class="gterm" data-gl="modelo" data-def="O programa de IA que lê o seu pedido e escreve a resposta, como o Claude ou o GPT. Outro modelo = outra IA; uma conversa nova do mesmo assistente também serve como segundo olhar.">modelo</span>, na mesma conversa, que revise o próprio trabalho, ele costuma concordar consigo mesmo. Um modelo diferente, ou uma conversa nova, olha com menos apego.</p><p>Só tem um assistente? Abra uma conversa nova nele: já é um olhar com menos apego. Outro modelo é melhor ainda. O curso chama isso de <span class="gterm" data-gl="revisao-cruzada" data-def="Um modelo faz o trabalho e outro modelo, ou outra conversa, examina o resultado real apontando falhas com evidência.">revisão cruzada</span>: um faz, o outro confere.</p><p data-ex="desenvolvedor">Rafael pediu ao Claude o plano de uma área de acesso com senha para o site da clínica. Depois pediu ao Codex que lesse o mesmo plano e apontasse falhas.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Revisão do plano</span></div><div class="tela-caso" data-rotulo="Mesma conversa"><div class="tela-body"><p class="msg eu"><span class="quem">Rafael</span>Revise o plano que você acabou de escrever.</p><p class="msg ia falha"><span class="quem">Claude</span>O plano está completo e cobre os requisitos. Não vejo ajustes necessários.</p></div><p class="tela-nota ruim">Quem escreveu, na mesma conversa, confirmou o próprio plano.</p></div><div class="tela-caso" data-rotulo="Outro modelo"><div class="tela-body"><p class="msg eu"><span class="quem">Rafael</span>Leia o plano abaixo e aponte falhas, com o trecho que mostra cada uma.</p><p class="msg ia ok"><span class="quem">Codex</span>Falha 1: o plano não diz o que acontece quando a pessoa erra a senha várias vezes. Onde: a parte "Entrada" do plano lista só e-mail, senha e o botão entrar.</p></div><p class="tela-nota bom">Um olhar de fora achou um caso que o autor não previu.</p></div></div><figcaption><b>Toque ou clique nos dois botões do quadro</b> e compare as duas revisões.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">2</span>Os dois podem errar juntos</h2><p>A revisão cruzada acha falhas. Ela não garante que não sobrou nenhuma. Se os dois modelos leram o mesmo dado errado, os dois vão concordar com o erro.</p><p data-ex="analista">Carla pediu a um modelo a fórmula do prazo médio de transporte, da saída do armazém até a entrega. O segundo modelo revisou e aprovou. Os dois contaram a partir da data do pedido, e não da data de saída do armazém.</p><figure class="largo"><div class="lado"><div class="antes"><span class="rot">Dois aprovaram</span><p><b>O que Carla tinha:</b> a fórmula e o "está correta" dos dois modelos.</p><p><b>O que aconteceu:</b> o prazo de transporte saiu dois dias maior que o real.</p></div><div class="depois"><span class="rot">Conferiu no real</span><p><b>O que Carla fez:</b> calculou à mão três pedidos e comparou com a fórmula.</p><p><b>O que aconteceu:</b> a diferença apareceu no primeiro pedido.</p></div><p class="saldo"><b>Saldo:</b> três contas à mão pegaram o que duas revisões deixaram passar.</p></div></figure><div class="calma"><p><span class="k">Se travou aqui, é normal</span>Então a revisão não serve? Serve, e muito. Ela só não é a última palavra. Pense nela como mais um par de olhos, não como o carimbo final.</p></div></section><section class="step" data-kind="fundamento"><h2><span class="n">3</span>O que fecha a conferência</h2><p>Três coisas fecham o ciclo, e nenhuma é a opinião de um modelo. O <span class="gterm" data-gl="criterio-de-aceite" data-def="Frase escrita antes do trabalho que diz como você vai conferir que ficou pronto. Ex.: 'a mensagem de teste chega na caixa da recepção'.">critério de aceite</span> escrito antes. O teste no resultado real. A sua decisão.</p><p data-ex="desenvolvedor">Na área de acesso da clínica, o critério de Rafael era "depois de cinco senhas erradas, aparece o aviso de esperar dez minutos". Ele testou errando a senha cinco vezes.</p><figure class="largo"><div class="janela"><div class="tela-top"><i></i><i></i><i></i><span>O que fecha o ciclo</span></div><div class="janela-body"><div class="item doc"><span class="pin">1</span> Critério de aceite, escrito antes do trabalho</div><div class="item doc"><span class="pin">2</span> Teste no resultado real, feito por alguém</div><div class="item doc"><span class="pin">3</span> Decisão humana: entra ou não entra</div></div></div><ol class="passos"><li><span class="pin">1</span><span>Diz o que conferir.</span></li><li><span class="pin">2</span><span>Mostra se passou.</span></li><li><span class="pin">3</span><span>Assume a responsabilidade.</span></li></ol></figure><div class="quiz" data-answer="a"><p class="qk">Teste-se</p><p class="q">Claude escreveu, Codex revisou e aprovou. O que ainda falta antes de entregar?</p><button class="opt" data-k="a" data-fb="Isso. A aprovação ajuda, mas quem fecha é o teste contra o critério.">Testar contra o critério</button><button class="opt" data-k="b" data-fb="Um terceiro modelo é mais uma opinião. Continua faltando o teste.">Pedir um terceiro modelo</button><button class="opt" data-k="c" data-fb="Pedir de novo ao autor tende a repetir a aprovação.">Pedir ao Claude revisar</button><p class="qfb" aria-live="polite"></p></div></section><section class="step" data-kind="fundamento"><h2><span class="n">4</span>O revisor recebe o original, não um resumo</h2><p>Para a revisão valer, o segundo modelo recebe o mesmo <span class="gterm" data-gl="briefing" data-def="Arquivo curto com objetivo, escopo, critérios de aceite e limites de uma tarefa. Os dois modelos leem o mesmo.">briefing</span> e o trabalho de verdade: o arquivo, o plano, a planilha. Nunca um resumo do que o primeiro disse que fez.</p><p data-ex="analista">Carla passou a colar o pedido original e anexar a planilha pelo clipe do chat. Antes, ela colava só a resposta da primeira IA. Num assistente de código, basta citar o arquivo pelo nome.</p><figure class="largo"><div class="lado"><div class="antes"><span class="rot">Resumo</span><p>"O outro modelo disse que a fórmula está certa. Confira."</p></div><div class="depois"><span class="rot">Original</span><p>O pedido inicial, a planilha e a fórmula, com: "aponte falhas com o trecho que mostra cada uma".</p></div></div><figcaption>Com o resumo, o revisor confere uma frase. Com o original, confere o trabalho.</figcaption></figure></section><section class="practice" data-mode="analise"><p class="pk">Pratique agora <span class="pcount">0/3</span></p><h3 class="ph">O que ainda falta?</h3><p class="pgoal">Pronto quando você tiver respondido as três perguntas do caso. Cerca de 8 minutos, no papel ou no bloco de notas.</p><p class="psafe">É só leitura de um caso. Se duas respostas parecerem certas, escolha a que tem teste no resultado real.</p><p><b>O caso.</b> Carla pediu ao Claude uma rotina que junta as planilhas de entrega da semana. Colou a resposta no Codex com "está certo?". O Codex respondeu "sim, parece correto". Carla mandou o relatório à diretoria.</p><ol class="psteps"><li><label><input type="checkbox" data-ptask="1"><span>O que o Codex recebeu: o original ou um resumo?</span></label></li><li><label><input type="checkbox" data-ptask="2"><span>Qual critério de aceite faltou escrever antes?</span></label></li><li><label><input type="checkbox" data-ptask="3"><span>Que teste de cinco minutos Carla faria antes de enviar?</span></label></li></ol><details class="gabarito"><summary>Ver gabarito</summary><p>1. Só a resposta do Claude, sem as planilhas e sem o pedido original: faltou o material para conferir. 2. Algo como "o total de pedidos do relatório é igual à soma das planilhas da semana". 3. Somar a coluna de pedidos das planilhas e comparar com o total do relatório.</p></details><p class="pdone">Você já sabe o que falta quando "os dois concordaram".</p></section><div class="fecho"><div class="cola"><p class="k">Cola da aula</p><h3>Revisão cruzada</h3><ol><li><span><b>Outro olhar</b>modelo diferente ou conversa nova acha o que o autor não vê.</span></li><li><span><b>Não é prova</b>dois modelos podem errar juntos.</span></li><li><span><b>Quem fecha</b>critério, teste no real e a sua decisão.</span></li></ol></div><div class="next-action"><p class="nak">Seu próximo passo</p><p class="na-win">Você já sabe usar um segundo modelo sem tratá-lo como carimbo final.</p><p class="na-action">Na próxima revisão que pedir, mande o original e peça "falhas com o trecho que mostra cada uma". Leva dois minutos a mais.</p><p class="na-hook">Na próxima aula: se o critério de aceite fecha o ciclo, como escrever um que funcione?</p></div></div><details class="complementar"><summary>Material complementar · De onde vem esta aula<small>Aprofundamento do tópico. Não conta no tempo da aula.</small></summary><section class="comp-sec"><h3>O que as fontes dizem</h3><p>A síntese do ARCKHÉ de 27 de setembro de 2026 resume assim: a revisão cruzada ajuda a revelar problemas, mas concordância entre modelos não comprova que o sistema funciona. Critérios de aceite, testes e verificação humana fecham o ciclo.</p><p>O kit Use Both, resumido na área Codex + Claude do Eventos ARCKHÉ, diz o mesmo no nível 1: uma IA escreve o plano, a outra critica o mesmo arquivo, só lendo, com achados com evidência e gravidade, em no máximo duas rodadas. "Duas IAs concordando não é prova independente."</p><h3>Por que o autorrevisor falha</h3><p>Na leitura de Mark Kashef, autor do vídeo que acompanha o kit, o modelo que escreveu o plano, ainda mais na mesma sessão, tende a aprová-lo. Um modelo diferente, ou uma sessão nova, dá outro resultado. É um relato do autor, sem medição publicada.</p><p class="comp-fontes">Fontes: <a href="https://linnoff88-dev.github.io/arckhe-ai/">Área Codex + Claude — Eventos ARCKHÉ</a> · <a href="https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/" do Use Both</a></p></section></details><nav class="lnav"><a href="#aula-1">← aula anterior</a><a class="next" href="#aula-3">próxima aula →</a></nav><p class="aula-pe">Aula 2 · Dev com IA v6.2 · ARCKHÉ AI</p></div><script type="application/json" id="cards-2">
 [
-  {"front":"Você só tem um assistente de IA. Como conseguir um segundo olhar sobre o trabalho dele?","back":"Abrindo uma conversa nova, com o pedido original e o arquivo, e pedindo falhas com evidência. Outra IA é ainda melhor."},
-  {"front":"Uma fórmula foi aprovada por duas IAs. Qual o teste mais barato antes de enviar o relatório?","back":"Calcular à mêo dois ou três casos e comparar com o que a fórmula deu."},
-  {"front":"O que mandar ao modelo revisor para a revisêo valer?","back":"O mesmo briefing e o trabalho de verdade (arquivo, plano, planilha), pedindo falhas com o trecho que mostra cada uma."}
+{"front":"Você só tem um assistente de IA. Como conseguir um segundo olhar sobre o trabalho dele?","back":"Abrindo uma conversa nova, com o pedido original e o arquivo, e pedindo falhas com evidência. Outra IA é ainda melhor."},
+{"front":"Uma fórmula foi aprovada por duas IAs. Qual o teste mais barato antes de enviar o relatório?","back":"Calcular à mão dois ou três casos e comparar com o que a fórmula deu."},
+{"front":"O que mandar ao modelo revisor para a revisão valer?","back":"O mesmo briefing e o trabalho de verdade (arquivo, plano, planilha), pedindo falhas com o trecho que mostra cada uma."}
 ]
-</script>
-</section>
+</script></section>

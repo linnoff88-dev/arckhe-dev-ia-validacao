@@ -1,191 +1,43 @@
-<style>
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-</style>
-<section class="view" id="v-aula-27" data-aula="27" data-tempo="13min">
-<div class="aula">
-<header class="a-hero">
-  <p class="kicker">Módulo 6 · Aula 2 de 5</p>
-  <h1>Esforço alto onde pesa, <em>baixo onde é rotina</em></h1>
-  <figure class="cena"><img src="assets/img/aula-27.webp" width="1280" height="720" alt="Uma analista de operações cola adesivos de três cores numa folha com cinco etapas desenhadas, marcando quanto esforço cada etapa merece."></figure>
-  <p class="promise">Você consegue marcar o esforço alto, médio ou baixo para cada passo do ciclo do seu piloto, e dizer por quê.</p>
-  <p class="why">Muita gente deixa o esforço no máximo para tudo, por segurança, ou no mínimo, para economizar. As duas escolhas custam: uma em tempo e uso da conta, a outra em erros nas partes difíceis.</p>
-  <div class="em1min">
-    <p class="k">Em 1 minuto</p>
-    <ol>
-      <li>Esforço é um controle diferente do modelo: quanto ele pensa antes de responder.</li>
-      <li>Planejar e resolver problema difícil pedem médio ou alto. Rotina pede menos.</li>
-      <li>Mais esforço nêo traz o arquivo que faltou.</li>
-    </ol>
-  </div>
-</header>
-
-<section class="step" data-kind="fundamento">
-  <h2><span class="n">1</span>Modelo e esforço sêo dois controles</h2>
-  <p>O <span class="gterm" data-gl="modelo" data-def="O programa de IA que lê o seu pedido e escreve a resposta, como o Claude ou o GPT. Outro modelo = outra IA; uma conversa nova do mesmo assistente também serve como segundo olhar.">modelo</span> é qual IA trabalha. O <span class="gterm" data-gl="esforco-de-raciocinio" data-def="Controle de quanto o modelo analisa antes de responder. Mais esforço costuma demorar mais e consumir mais uso da conta.">esforço de raciocínio</span> é quanto ela analisa antes de responder. Você pode mudar um sem mudar o outro.</p>
-  <p data-ex="desenvolvedor">Rafael usa o mesmo modelo o dia todo. O que ele muda é o esforço: alto no plano da área de acesso, baixo para trocar textos de botões.</p>
-  <figure class="largo">
-    <div class="lado">
-      <div class="bom"><span class="rot">Modelo</span><p>Qual IA faz o trabalho. Troca quando a comparaçêo da aula 26 mostra que outra entrega melhor.</p></div>
-      <div class="neutro"><span class="rot">Esforço</span><p>Quanto ela analisa. Sobe e desce a cada etapa, no mesmo modelo.</p></div>
-    </div>
-    <figcaption>Dois botões diferentes. A aula de hoje é sobre o segundo.</figcaption>
-  </figure>
-</section>
-
-<section class="step" data-kind="fundamento">
-  <h2><span class="n">2</span>Onde subir: planejar, problema difícil, revisêo pesada</h2>
-  <p>Suba o esforço quando um erro custa caro ou quando há muitas partes para considerar juntas. Planejar, caçar um erro que ninguém acha e revisar uma mudança grande entram aqui.</p>
-  <p>O quadro percorre o ciclo inteiro, do <span class="gterm" data-gl="briefing" data-def="Arquivo curto com objetivo, escopo, critérios de aceite e limites de uma tarefa. Os dois modelos leem o mesmo.">briefing</span> ao <span class="gterm" data-gl="handoff" data-def="Arquivo curto que registra decisões, pendências e a próxima açêo, para outra conversa ou outro modelo continuar de onde parou.">handoff</span>.</p>
-  <p data-ex="analista">Carla pediu esforço alto só na hora de planejar como juntar planilhas com colunas diferentes. O resto do trabalho foi em médio.</p>
-  <figure class="largo">
-    <div class="janela">
-      <div class="tela-top"><i></i><i></i><i></i><span>Ciclo do piloto · esforço por passo</span></div>
-      <div class="janela-body">
-        <div class="item doc"><span class="pin">1</span> Definir o briefing: você escreve; a IA só revisa, em médio</div>
-        <div class="item doc"><span class="pin">2</span> Planejar e criticar: médio ou alto</div>
-        <div class="item doc"><span class="pin">3</span> Construir: médio; partes repetitivas, baixo</div>
-        <div class="item doc"><span class="pin">4</span> Revisar e comprovar: médio; mudança grande, alto</div>
-        <div class="item doc"><span class="pin">5</span> Registrar o handoff: baixo</div>
-      </div>
-    </div>
-    <ol class="passos">
-      <li><span class="pin">1</span><span>O critério é seu; a IA só aponta furos.</span></li>
-      <li><span class="pin">2</span><span>Um plano ruim estraga todo o resto.</span></li>
-      <li><span class="pin">3</span><span>Siga o plano; suba só se travar.</span></li>
-      <li><span class="pin">4</span><span>Quanto maior a mudança, mais esforço na revisêo.</span></li>
-      <li><span class="pin">5</span><span>Resumir o que já existe é rotina.</span></li>
-    </ol>
-  </figure>
-</section>
-
-<section class="step" data-kind="fundamento">
-  <h2><span class="n">3</span>Onde baixar, e onde o esforço nêo ajuda</h2>
-  <p>Tarefa de rotina, como renomear, formatar ou trocar um texto, costuma sair igual com menos esforço, mais rápido e gastando menos. Confira pelos critérios. Mas "o mínimo para tudo" nêo é regra segura: a parte difícil sai pior.</p>
-  <p>E há um limite: se faltou a planilha ou o critério, nenhum esforço resolve. Primeiro o material, depois o esforço.</p>
-  <p data-ex="analista">Carla subiu o esforço para o máximo quando o relatório saiu errado. Continuou errado: faltava a planilha de quinta-feira na pasta.</p>
-  <figure class="largo">
-    <div class="lado">
-      <div class="antes"><span class="rot">Esforço máximo, sem a planilha</span><p><b>Pedido:</b> "Pense com calma e refaça o relatório."</p><p><b>Resultado:</b> demorou o triplo e o total continuou errado.</p></div>
-      <div class="depois"><span class="rot">Esforço médio, com a planilha</span><p><b>Pedido:</b> o mesmo, com a planilha de quinta na pasta.</p><p><b>Resultado:</b> total igual à soma das planilhas.</p></div>
-      <p class="saldo"><b>Saldo:</b> o que faltava era material, nêo raciocínio.</p>
-    </div>
-  </figure>
-  <div class="calma"><p><span class="k">Se travou aqui, é normal</span>Nêo sabe se a tarefa é difícil? Comece em médio. Suba só se a resposta falhar num critério por falta de análise, e nêo por falta de material.</p></div>
-</section>
-
-<section class="step" data-kind="ferramenta">
-  <h2><span class="n">4</span>Onde se escolhe o esforço</h2>
-  <p>Cada ferramenta mostra esse controle de um jeito, e nem todas mostram. No app ou na extensêo, quando existe, fica perto do nome do modelo. No chat, pode aparecer como "raciocínio", "pensar mais" ou "pensamento estendido", às vezes só liga ou desliga. No <span class="gterm" data-gl="terminal" data-def="Janela de texto em que você digita comandos para o computador executar e lê a resposta.">terminal</span>, vai no próprio comando.</p>
-  <p data-ex="desenvolvedor">Rafael pede a crítica do plano em esforço alto e a lista dos textos de botêo em baixo, cada uma no seu comando.</p>
-  <figure class="largo">
-    <div class="janela">
-      <div class="tela-top"><i></i><i></i><i></i><span>Onde fica o controle</span></div>
-      <div class="janela-body">
-        <div class="item doc"><span class="pin">1</span> App ou extensêo: perto do nome do modelo, quando existe</div>
-        <div class="item doc"><span class="pin">2</span> Chat: "raciocínio", "pensar mais" ou "pensamento estendido"</div>
-        <div class="item doc"><span class="pin">3</span> Terminal: no próprio comando, como no quadro abaixo</div>
-      </div>
-    </div>
-    <ol class="passos">
-      <li><span class="pin">1</span><span>Às vezes sêo níveis; às vezes, um menu.</span></li>
-      <li><span class="pin">2</span><span>Muitas vezes é só liga ou desliga.</span></li>
-      <li><span class="pin">3</span><span>O nível vai escrito junto com o pedido.</span></li>
-    </ol>
-    <figcaption>Nêo achou o controle? A ferramenta decide sozinha. Vale o resto da aula: material antes, régua depois.</figcaption>
-  </figure>
-  <figure class="largo"><div class="terminal"><div class="tela-top"><i></i><i></i><i></i><span>Terminal</span></div>
-<pre><code><span class="pr">$</span> codex exec -c model_reasoning_effort=high "Leia plan-v1.md e aponte falhas com evidência."
-<span class="pr">$</span> claude -p --effort low "Liste os textos de botêo que aparecem em contato.html."</code></pre>
-<p class="tela-nota">No Codex, o esforço é o <code>model_reasoning_effort</code> (de minimal a high; alguns modelos aceitam mais), escrito no <code>config.toml</code> do Codex ou no comando com <code>-c</code>. No Claude Code, é o <code>--effort</code> (low, medium, high, xhigh ou max).</p></div>
-  <figcaption>O mesmo modelo, dois esforços, cada um na etapa que pede.</figcaption></figure>
-  <div class="quiz" data-answer="c">
-    <p class="qk">Teste-se</p>
-    <p class="q">A IA errou o total do relatório. Antes de subir o esforço, o que você confere?</p>
-    <button class="opt" data-k="a" data-fb="Trocar de modelo muda duas coisas de uma vez. Primeiro o material.">Se outro modelo acertaria</button>
-    <button class="opt" data-k="b" data-fb="Esforço máximo nêo traz a planilha que faltou.">Se o esforço já está no máximo</button>
-    <button class="opt" data-k="c" data-fb="Isso. Sem o material completo, nenhum esforço acerta a conta.">Se todo o material estava lá</button>
-    <p class="qfb" aria-live="polite"></p>
-  </div>
-</section>
-
-<section class="practice" data-mode="analise">
-  <p class="pk">Pratique agora <span class="pcount">0/3</span></p>
-  <h3 class="ph">O esforço de cada passo do seu piloto</h3>
-  <p class="pgoal">Pronto quando cada um dos cinco passos do seu piloto tiver um nível e uma frase de motivo. Cerca de 8 minutos, no papel ou no bloco de notas.</p>
-  <p class="psafe">Você só anota; nada roda. Nêo tem piloto? Use o formulário do Rafael ou o relatório da Carla como exemplo.</p>
-  <div class="pcodewrap"><button class="pcopy" type="button">copiar</button><pre class="pcode">Passo | Esforço | Por quê
+<style>@media (max-width:768px){body{font-size:15px}.container,.maxw,.wrap{padding:0 1rem}h1{font-size:1.8rem}h2{font-size:1.4rem}h3{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.menu,.nav{flex-wrap:wrap}.btn,.cta{width:100%;text-align:center}.banner,.hero{padding:2rem 1rem}table{display:block;overflow-x:auto}pre{font-size:.8rem;overflow-x:auto}img,video{max-width:100%;height:auto}}@media (max-width:480px){body{font-size:14px}h1{font-size:1.5rem}h2{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.btn,.cta{padding:.7rem 1rem}}@media (min-width:1200px){.container,.wrap{max-width:1100px;margin:0 auto}}/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> <section class="view" id="v-aula-27" data-aula="27" data-tempo="13min"> <div class="aula"> <header class="a-hero"> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <p class="kicker">Módulo 6 · Aula 2 de 5</p> <h1>Esforço alto onde pesa, <em>baixo onde é rotina</em></h1> <figure class="cena"><img src="https://linnoff88-dev.github.io/arckhe-dev-ia-validacao/aulas/" width="1280" height="720" alt="Uma analista de operações cola adesivos de três cores numa folha com cinco etapas desenhadas, marcando quanto esforço cada etapa merece."></figure> <p class="promise">Você consegue marcar o esforço alto, médio ou baixo para cada passo do ciclo do seu piloto, e dizer por quê.</p> <p class="why">Muita gente deixa o esforço no máximo para tudo, por segurança, ou no mínimo, para economizar. As duas escolhas custam: uma em tempo e uso da conta, a outra em erros nas partes difíceis.</p> <div class="em1min"> <p class="k">Em 1 minuto</p> <ol> <li>Esforço é um controle diferente do modelo: quanto ele pensa antes de responder.</li> <li>Planejar e resolver problema difícil pedem médio ou alto. Rotina pede menos.</li> <li>Mais esforço não traz o arquivo que faltou.</li> </ol> </div> </header> <section class="step" data-kind="fundamento"> <h2><span class="n">1</span>Modelo e esforço são dois controles</h2> <p>O <span class="gterm" data-gl="modelo" data-def="O programa de IA que lê o seu pedido e escreve a resposta, como o Claude ou o GPT. Outro modelo = outra IA; uma conversa nova do mesmo assistente também serve como segundo olhar.">modelo</span> é qual IA trabalha. O <span class="gterm" data-gl="esforco-de-raciocinio" data-def="Controle de quanto o modelo analisa antes de responder. Mais esforço costuma demorar mais e consumir mais uso da conta.">esforço de raciocínio</span> é quanto ela analisa antes de responder. Você pode mudar um sem mudar o outro.</p> <p data-ex="desenvolvedor">Rafael usa o mesmo modelo o dia todo. O que ele muda é o esforço: alto no plano da área de acesso, baixo para trocar textos de botões.</p> <figure class="largo"> <div class="lado"> <div class="bom"><span class="rot">Modelo</span><p>Qual IA faz o trabalho. Troca quando a comparação da aula 26 mostra que outra entrega melhor.</p></div> <div class="neutro"><span class="rot">Esforço</span><p>Quanto ela analisa. Sobe e desce a cada etapa, no mesmo modelo.</p></div> </div> <figcaption>Dois botões diferentes. A aula de hoje é sobre o segundo.</figcaption> </figure> </section> <section class="step" data-kind="fundamento"> <h2><span class="n">2</span>Onde subir: planejar, problema difícil, revisão pesada</h2> <p>Suba o esforço quando um erro custa caro ou quando há muitas partes para considerar juntas. Planejar, caçar um erro que ninguém acha e revisar uma mudança grande entram aqui.</p> <p>O quadro percorre o ciclo inteiro, do <span class="gterm" data-gl="briefing" data-def="Arquivo curto com objetivo, escopo, critérios de aceite e limites de uma tarefa. Os dois modelos leem o mesmo.">briefing</span> ao <span class="gterm" data-gl="handoff" data-def="Arquivo curto que registra decisões, pendências e a próxima ação, para outra conversa ou outro modelo continuar de onde parou.">handoff</span>.</p> <p data-ex="analista">Carla pediu esforço alto só na hora de planejar como juntar planilhas com colunas diferentes. O resto do trabalho foi em médio.</p> <figure class="largo"> <div class="janela"> <div class="tela-top"><i></i><i></i><i></i><span>Ciclo do piloto · esforço por passo</span></div> <div class="janela-body"> <div class="item doc"><span class="pin">1</span> Definir o briefing: você escreve; a IA só revisa, em médio</div> <div class="item doc"><span class="pin">2</span> Planejar e criticar: médio ou alto</div> <div class="item doc"><span class="pin">3</span> Construir: médio; partes repetitivas, baixo</div> <div class="item doc"><span class="pin">4</span> Revisar e comprovar: médio; mudança grande, alto</div> <div class="item doc"><span class="pin">5</span> Registrar o handoff: baixo</div> </div> </div> <ol class="passos"> <li><span class="pin">1</span><span>O critério é seu; a IA só aponta furos.</span></li> <li><span class="pin">2</span><span>Um plano ruim estraga todo o resto.</span></li> <li><span class="pin">3</span><span>Siga o plano; suba só se travar.</span></li> <li><span class="pin">4</span><span>Quanto maior a mudança, mais esforço na revisão.</span></li> <li><span class="pin">5</span><span>Resumir o que já existe é rotina.</span></li> </ol> </figure> </section> <section class="step" data-kind="fundamento"> <h2><span class="n">3</span>Onde baixar, e onde o esforço não ajuda</h2> <p>Tarefa de rotina, como renomear, formatar ou trocar um texto, costuma sair igual com menos esforço, mais rápido e gastando menos. Confira pelos critérios. Mas "o mínimo para tudo" não é regra segura: a parte difícil sai pior.</p> <p>E há um limite: se faltou a planilha ou o critério, nenhum esforço resolve. Primeiro o material, depois o esforço.</p> <p data-ex="analista">Carla subiu o esforço para o máximo quando o relatório saiu errado. Continuou errado: faltava a planilha de quinta-feira na pasta.</p> <figure class="largo"> <div class="lado"> <div class="antes"><span class="rot">Esforço máximo, sem a planilha</span><p><b>Pedido:</b> "Pense com calma e refaça o relatório."</p><p><b>Resultado:</b> demorou o triplo e o total continuou errado.</p></div> <div class="depois"><span class="rot">Esforço médio, com a planilha</span><p><b>Pedido:</b> o mesmo, com a planilha de quinta na pasta.</p><p><b>Resultado:</b> total igual à soma das planilhas.</p></div> <p class="saldo"><b>Saldo:</b> o que faltava era material, não raciocínio.</p> </div> </figure> <div class="calma"><p><span class="k">Se travou aqui, é normal</span>Não sabe se a tarefa é difícil? Comece em médio. Suba só se a resposta falhar num critério por falta de análise, e não por falta de material.</p></div> </section> <section class="step" data-kind="ferramenta"> <h2><span class="n">4</span>Onde se escolhe o esforço</h2> <p>Cada ferramenta mostra esse controle de um jeito, e nem todas mostram. No app ou na extensão, quando existe, fica perto do nome do modelo. No chat, pode aparecer como "raciocínio", "pensar mais" ou "pensamento estendido", às vezes só liga ou desliga. No <span class="gterm" data-gl="terminal" data-def="Janela de texto em que você digita comandos para o computador executar e lê a resposta.">terminal</span>, vai no próprio comando.</p> <p data-ex="desenvolvedor">Rafael pede a crítica do plano em esforço alto e a lista dos textos de botão em baixo, cada uma no seu comando.</p> <figure class="largo"> <div class="janela"> <div class="tela-top"><i></i><i></i><i></i><span>Onde fica o controle</span></div> <div class="janela-body"> <div class="item doc"><span class="pin">1</span> App ou extensão: perto do nome do modelo, quando existe</div> <div class="item doc"><span class="pin">2</span> Chat: "raciocínio", "pensar mais" ou "pensamento estendido"</div> <div class="item doc"><span class="pin">3</span> Terminal: no próprio comando, como no quadro abaixo</div> </div> </div> <ol class="passos"> <li><span class="pin">1</span><span>Às vezes são níveis; às vezes, um menu.</span></li> <li><span class="pin">2</span><span>Muitas vezes é só liga ou desliga.</span></li> <li><span class="pin">3</span><span>O nível vai escrito junto com o pedido.</span></li> </ol> <figcaption>Não achou o controle? A ferramenta decide sozinha. Vale o resto da aula: material antes, régua depois.</figcaption> </figure> <figure class="largo"><div class="terminal"><div class="tela-top"><i></i><i></i><i></i><span>Terminal</span></div> <pre><code><span class="pr">$</span> codex exec -c model_reasoning_effort=high "Leia plan-v1.md e aponte falhas com evidência."
+<span class="pr">$</span> claude -p --effort low "Liste os textos de botão que aparecem em contato.html."</code></pre> <p class="tela-nota">No Codex, o esforço é o <code>model_reasoning_effort</code> (de minimal a high; alguns modelos aceitam mais), escrito no <code>config.toml</code> do Codex ou no comando com <code>-c</code>. No Claude Code, é o <code>--effort</code> (low, medium, high, xhigh ou max).</p></div> <figcaption>O mesmo modelo, dois esforços, cada um na etapa que pede.</figcaption></figure> <div class="quiz" data-answer="c"> <p class="qk">Teste-se</p> <p class="q">A IA errou o total do relatório. Antes de subir o esforço, o que você confere?</p> <button class="opt" data-k="a" data-fb="Trocar de modelo muda duas coisas de uma vez. Primeiro o material.">Se outro modelo acertaria</button> <button class="opt" data-k="b" data-fb="Esforço máximo não traz a planilha que faltou.">Se o esforço já está no máximo</button> <button class="opt" data-k="c" data-fb="Isso. Sem o material completo, nenhum esforço acerta a conta.">Se todo o material estava lá</button> <p class="qfb" aria-live="polite"></p> </div> </section> <section class="practice" data-mode="analise"> <p class="pk">Pratique agora <span class="pcount">0/3</span></p> <h3 class="ph">O esforço de cada passo do seu piloto</h3> <p class="pgoal">Pronto quando cada um dos cinco passos do seu piloto tiver um nível e uma frase de motivo. Cerca de 8 minutos, no papel ou no bloco de notas.</p> <p class="psafe">Você só anota; nada roda. Não tem piloto? Use o formulário do Rafael ou o relatório da Carla como exemplo.</p> <div class="pcodewrap"><button class="pcopy" type="button">copiar</button><pre class="pcode">Passo | Esforço | Por quê
 1. Definir o briefing | &lt;baixo/médio/alto&gt; | &lt;motivo&gt;
 2. Planejar e criticar | &lt; &gt; | &lt; &gt;
 3. Construir | &lt; &gt; | &lt; &gt;
 4. Revisar e comprovar | &lt; &gt; | &lt; &gt;
-5. Registrar o handoff | &lt; &gt; | &lt; &gt;</pre></div>
-  <ol class="psteps">
-    <li><label><input type="checkbox" data-ptask="1"> <span>Copie o molde e preencha o nível de cada passo.</span></label></li>
-    <li><label><input type="checkbox" data-ptask="2"> <span>Escreva o motivo: erro caro, muitas partes, ou rotina.</span></label></li>
-    <li><label><input type="checkbox" data-ptask="3"> <span>Marque um passo em que você confere o material antes de subir o esforço.</span></label></li>
-  </ol>
-  <details class="gabarito"><summary>Ver gabarito</summary>
-    <p>Uma resposta razoável: briefing médio (só revisêo); planejar e criticar alto (um plano ruim estraga o resto); construir médio; revisar médio, alto se a mudança for grande; handoff baixo. O passo 4 é bom para conferir o material: faltou arquivo? Arrume antes de subir o esforço.</p>
-  </details>
-  <p class="pdone">Você já distribui o esforço pelas etapas, em vez de um botêo fixo para tudo.</p>
-</section>
-
-<div class="fecho">
-  <div class="cola">
-    <p class="k">Cola da aula</p>
-    <h3>Esforço por etapa</h3>
-    <ol>
-      <li><span><b>Dois controles</b>modelo é qual IA; esforço é quanto ela analisa.</span></li>
-      <li><span><b>Sobe</b>no plano, no problema difícil e na revisêo grande.</span></li>
-      <li><span><b>Material antes</b>esforço nêo substitui o arquivo que faltou.</span></li>
-    </ol>
-  </div>
-  <div class="next-action">
-    <p class="nak">Seu próximo passo</p>
-    <p class="na-win">Você já escolhe o esforço pela etapa, nêo pelo hábito.</p>
-    <p class="na-action">No próximo pedido de rotina, baixe o esforço um nível e confira pelos critérios se a entrega continuou igual.</p>
-    <p class="na-hook">Na próxima aula: quanto custou cada etapa do seu piloto, em tempo e em uso da conta?</p>
-  </div>
-</div>
-<details class="complementar">
-  <summary>Material complementar · O que a síntese diz sobre esforço<small>Aprofundamento do tópico. Nêo conta no tempo da aula.</small></summary>
-  <section class="comp-sec"><h3>Esforço, segundo as fontes</h3><p>A síntese do ARCKHÉ de 27 de setembro de 2026: planejamento e problemas difíceis podem justificar esforço médio ou alto; tarefas rotineiras podem usar menos; uma revisêo complexa também pode precisar de mais. O nível mínimo para todo o restante nêo é uma regra segura.</p><p>A mensagem que deu origem ao curso resume o motivo: ajustar o modelo e o esforço a cada etapa evita gastar recursos de uma tarefa complexa em ações simples.</p>
-    <p class="comp-fontes">Fontes: síntese executiva e mensagem de 27/09/2026, nos arquivos de origem do curso, pasta <code>docs/</code>.</p></section>
-</details>
-<nav class="lnav"><a href="#aula-26">← aula anterior</a><a class="next" href="#aula-28">próxima aula →</a></nav>
-<p class="aula-pe">Aula 27 · Dev com IA v6.2 · ARCKHÉ AI</p>
-</div>
-<script type="application/json" id="cards-27">
-[
+5. Registrar o handoff | &lt; &gt; | &lt; &gt;</pre></div> <ol class="psteps"> <li><label><input type="checkbox" data-ptask="1"> <span>Copie o molde e preencha o nível de cada passo.</span></label></li> <li><label><input type="checkbox" data-ptask="2"> <span>Escreva o motivo: erro caro, muitas partes, ou rotina.</span></label></li> <li><label><input type="checkbox" data-ptask="3"> <span>Marque um passo em que você confere o material antes de subir o esforço.</span></label></li> </ol> <details class="gabarito"><summary>Ver gabarito</summary> <p>Uma resposta razoável: briefing médio (só revisão); planejar e criticar alto (um plano ruim estraga o resto); construir médio; revisar médio, alto se a mudança for grande; handoff baixo. O passo 4 é bom para conferir o material: faltou arquivo? Arrume antes de subir o esforço.</p> </details> <p class="pdone">Você já distribui o esforço pelas etapas, em vez de um botão fixo para tudo.</p> </section> <div class="fecho"> <div class="cola"> <p class="k">Cola da aula</p> <h3>Esforço por etapa</h3> <ol> <li><span><b>Dois controles</b>modelo é qual IA; esforço é quanto ela analisa.</span></li> <li><span><b>Sobe</b>no plano, no problema difícil e na revisão grande.</span></li> <li><span><b>Material antes</b>esforço não substitui o arquivo que faltou.</span></li> </ol> </div> <div class="next-action"> <p class="nak">Seu próximo passo</p> <p class="na-win">Você já escolhe o esforço pela etapa, não pelo hábito.</p> <p class="na-action">No próximo pedido de rotina, baixe o esforço um nível e confira pelos critérios se a entrega continuou igual.</p> <p class="na-hook">Na próxima aula: quanto custou cada etapa do seu piloto, em tempo e em uso da conta?</p> </div> </div> <details class="complementar"> <summary>Material complementar · O que a síntese diz sobre esforço<small>Aprofundamento do tópico. Não conta no tempo da aula.</small></summary> <section class="comp-sec"><h3>Esforço, segundo as fontes</h3><p>A síntese do ARCKHÉ de 27 de setembro de 2026: planejamento e problemas difíceis podem justificar esforço médio ou alto; tarefas rotineiras podem usar menos; uma revisão complexa também pode precisar de mais. O nível mínimo para todo o restante não é uma regra segura.</p><p>A mensagem que deu origem ao curso resume o motivo: ajustar o modelo e o esforço a cada etapa evita gastar recursos de uma tarefa complexa em ações simples.</p> <p class="comp-fontes">Fontes: síntese executiva e mensagem de 27/09/2026, nos arquivos de origem do curso, pasta <code>docs/</code>.</p></section> </details> <nav class="lnav"><a href="#aula-26">← aula anterior</a><a class="next" href="#aula-28">próxima aula →</a></nav> <p class="aula-pe">Aula 27 · Dev com IA v6.2 · ARCKHÉ AI</p> </div> <script type="application/json" id="cards-27"> [
   {"front":"Você vai pedir à IA para renomear vinte arquivos seguindo uma regra. Que esforço usa?","back":"Baixo. É rotina: sai igual, mais rápido e gastando menos."},
-  {"front":"O relatório continua errado mesmo com esforço máximo. Qual a primeira suspeita?","back":"Falta de material: uma planilha ou um critério que nêo estava no pedido."},
-  {"front":"Por que nêo deixar o esforço no mínimo para economizar em tudo?","back":"Porque as partes difíceis, como o plano e a revisêo grande, saem piores, e o conserto custa mais do que a economia."},
+  {"front":"O relatório continua errado mesmo com esforço máximo. Qual a primeira suspeita?","back":"Falta de material: uma planilha ou um critério que não estava no pedido."},
+  {"front":"Por que não deixar o esforço no mínimo para economizar em tudo?","back":"Porque as partes difíceis, como o plano e a revisão grande, saem piores, e o conserto custa mais do que a economia."},
   {"front":"No Codex pelo terminal, onde você escolhe o esforço de uma tarefa?","back":"No próprio comando: codex exec -c model_reasoning_effort=high (ou medium, low)."}
-]
-</script>
-</section>
+] </script> </section> 
